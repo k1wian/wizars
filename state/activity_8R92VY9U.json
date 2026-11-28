@@ -55,24 +55,24 @@
    "values": {
     "donations": 4212,
     "donationsReceived": 746,
-    "trophies": 584,
+    "trophies": 596,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-27T20:40:45.007311+00:00"
+   "last_change": "2026-11-28T13:36:14.044982+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
-    "donations": 991,
+    "donations": 1076,
     "donationsReceived": 0,
     "trophies": 311,
     "builderBaseTrophies": 3056,
     "expLevel": 174
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-27T20:44:50.043514+00:00"
+   "last_change": "2026-11-28T13:36:14.044982+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 2873,
-    "donationsReceived": 5864,
-    "trophies": 382,
+    "donationsReceived": 5926,
+    "trophies": 417,
     "builderBaseTrophies": 3479,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T12:32:08.081839+00:00"
+   "last_change": "2026-11-28T13:36:14.044982+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -420,13 +420,13 @@
    "name": "KingsZ",
    "values": {
     "donations": 6572,
-    "donationsReceived": 13950,
-    "trophies": 174,
+    "donationsReceived": 14094,
+    "trophies": 202,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T12:44:22.260791+00:00"
+   "last_change": "2026-11-28T13:36:14.044982+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -556,14 +556,14 @@
   "#LYCPGUU2V": {
    "name": "*Kurama*",
    "values": {
-    "donations": 215,
+    "donations": 274,
     "donationsReceived": 702,
     "trophies": 313,
     "builderBaseTrophies": 2467,
-    "expLevel": 144
+    "expLevel": 145
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-26T21:11:20.591425+00:00"
+   "last_change": "2026-11-28T13:36:14.044982+00:00"
   },
   "#R28URLR": {
    "name": "Legenda 97",
@@ -609,12 +609,12 @@
    "values": {
     "donations": 486,
     "donationsReceived": 587,
-    "trophies": 367,
+    "trophies": 385,
     "builderBaseTrophies": 3897,
     "expLevel": 193
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-11-28T10:38:56.193473+00:00"
+   "last_change": "2026-11-28T13:36:14.044982+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1055,14 +1055,14 @@
   "#LGRGJYRVR": {
    "name": "Derb",
    "values": {
-    "donations": 264,
+    "donations": 326,
     "donationsReceived": 808,
     "trophies": 487,
     "builderBaseTrophies": 3398,
     "expLevel": 206
    },
    "first_seen": "2026-11-24T05:58:43.284713+00:00",
-   "last_change": "2026-11-28T08:28:52.053184+00:00"
+   "last_change": "2026-11-28T13:36:14.044982+00:00"
   },
   "#G0V8LC8RC": {
    "name": "QazaqKhan",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T12:44:22.368017+00:00"
+ "updated": "2026-11-28T13:36:14.229009+00:00"
 }
