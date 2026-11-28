@@ -176,12 +176,12 @@
    "values": {
     "donations": 2911,
     "donationsReceived": 3768,
-    "trophies": 523,
+    "trophies": 563,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T14:45:05.351085+00:00"
+   "last_change": "2026-11-28T14:47:10.061068+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T14:45:06.029912+00:00"
+ "updated": "2026-11-28T14:47:10.223798+00:00"
 }
