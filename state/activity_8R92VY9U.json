@@ -67,12 +67,12 @@
    "values": {
     "donations": 1076,
     "donationsReceived": 0,
-    "trophies": 311,
+    "trophies": 321,
     "builderBaseTrophies": 3056,
     "expLevel": 174
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T13:36:14.044982+00:00"
+   "last_change": "2026-11-28T15:42:30.902019+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -128,24 +128,24 @@
    "values": {
     "donations": 2167,
     "donationsReceived": 2076,
-    "trophies": 531,
+    "trophies": 549,
     "builderBaseTrophies": 3418,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-26T18:18:30.974521+00:00"
+   "last_change": "2026-11-28T15:42:30.902019+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 3358,
+    "donations": 3403,
     "donationsReceived": 874,
     "trophies": 608,
     "builderBaseTrophies": 3217,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T12:32:08.081839+00:00"
+   "last_change": "2026-11-28T15:42:30.902019+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -419,14 +419,14 @@
   "#9JVVVJGQL": {
    "name": "KingsZ",
    "values": {
-    "donations": 6572,
-    "donationsReceived": 14094,
-    "trophies": 202,
+    "donations": 6615,
+    "donationsReceived": 14149,
+    "trophies": 242,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T13:36:14.044982+00:00"
+   "last_change": "2026-11-28T15:42:30.902019+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -696,14 +696,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 3604,
-    "donationsReceived": 2512,
+    "donations": 3614,
+    "donationsReceived": 2555,
     "trophies": 414,
     "builderBaseTrophies": 2812,
     "expLevel": 152
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-11-28T13:58:49.832552+00:00"
+   "last_change": "2026-11-28T15:42:30.902019+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T15:11:49.978251+00:00"
+ "updated": "2026-11-28T15:42:31.102639+00:00"
 }
