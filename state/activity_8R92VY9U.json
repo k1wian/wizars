@@ -127,13 +127,13 @@
    "name": "Димаш",
    "values": {
     "donations": 2167,
-    "donationsReceived": 2076,
+    "donationsReceived": 2099,
     "trophies": 549,
     "builderBaseTrophies": 3418,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T15:42:30.902019+00:00"
+   "last_change": "2026-11-28T18:07:05.552810+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -174,14 +174,14 @@
   "#QP8LPLL80": {
    "name": "Лорд",
    "values": {
-    "donations": 2911,
+    "donations": 2934,
     "donationsReceived": 3851,
     "trophies": 563,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T18:00:55.562015+00:00"
+   "last_change": "2026-11-28T18:07:05.552810+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T18:05:02.498909+00:00"
+ "updated": "2026-11-28T18:07:05.717914+00:00"
 }
