@@ -162,14 +162,14 @@
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
    "values": {
-    "donations": 1182,
+    "donations": 1261,
     "donationsReceived": 0,
     "trophies": 452,
     "builderBaseTrophies": 3553,
-    "expLevel": 209
+    "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-26T17:01:25.030597+00:00"
+   "last_change": "2026-11-28T15:44:34.324151+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -420,13 +420,13 @@
    "name": "KingsZ",
    "values": {
     "donations": 6615,
-    "donationsReceived": 14149,
-    "trophies": 242,
+    "donationsReceived": 14228,
+    "trophies": 282,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T15:42:30.902019+00:00"
+   "last_change": "2026-11-28T15:44:34.324151+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T15:42:31.102639+00:00"
+ "updated": "2026-11-28T15:44:34.506349+00:00"
 }
