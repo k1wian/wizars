@@ -236,12 +236,12 @@
    "values": {
     "donations": 690,
     "donationsReceived": 2601,
-    "trophies": 204,
+    "trophies": 215,
     "builderBaseTrophies": 2783,
     "expLevel": 167
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T11:18:54.632714+00:00"
+   "last_change": "2026-11-28T21:54:44.266313+00:00"
   },
   "#GPLYRL920": {
    "name": "10.KARMA.44",
@@ -283,14 +283,14 @@
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
-    "donations": 1574,
+    "donations": 1619,
     "donationsReceived": 1775,
     "trophies": 356,
     "builderBaseTrophies": 2972,
     "expLevel": 142
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T05:17:57.555107+00:00"
+   "last_change": "2026-11-28T21:54:44.266313+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -420,13 +420,13 @@
    "name": "KingsZ",
    "values": {
     "donations": 6647,
-    "donationsReceived": 14327,
+    "donationsReceived": 14372,
     "trophies": 493,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T21:52:41.843927+00:00"
+   "last_change": "2026-11-28T21:54:44.266313+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T21:52:41.964873+00:00"
+ "updated": "2026-11-28T21:54:44.373495+00:00"
 }
