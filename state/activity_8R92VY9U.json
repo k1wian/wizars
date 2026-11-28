@@ -421,12 +421,12 @@
    "values": {
     "donations": 6647,
     "donationsReceived": 14327,
-    "trophies": 461,
+    "trophies": 493,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T21:50:39.227353+00:00"
+   "last_change": "2026-11-28T21:52:41.843927+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T21:50:39.338978+00:00"
+ "updated": "2026-11-28T21:52:41.964873+00:00"
 }
