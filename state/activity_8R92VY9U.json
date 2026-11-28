@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 3471,
-    "donationsReceived": 8275,
+    "donationsReceived": 8315,
     "trophies": 382,
     "builderBaseTrophies": 3716,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-27T20:28:29.923267+00:00"
+   "last_change": "2026-11-28T13:58:49.832552+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -696,14 +696,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 3564,
+    "donations": 3604,
     "donationsReceived": 2512,
     "trophies": 414,
     "builderBaseTrophies": 2812,
     "expLevel": 152
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-11-28T13:56:46.603705+00:00"
+   "last_change": "2026-11-28T13:58:49.832552+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T13:56:46.787142+00:00"
+ "updated": "2026-11-28T13:58:50.002207+00:00"
 }
