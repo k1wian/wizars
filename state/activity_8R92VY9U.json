@@ -152,12 +152,12 @@
    "values": {
     "donations": 2360,
     "donationsReceived": 2426,
-    "trophies": 474,
+    "trophies": 486,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T14:45:05.351085+00:00"
+   "last_change": "2026-11-28T17:40:15.560552+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 2911,
-    "donationsReceived": 3768,
+    "donationsReceived": 3819,
     "trophies": 563,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T14:47:10.061068+00:00"
+   "last_change": "2026-11-28T17:40:15.560552+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -696,14 +696,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 3624,
+    "donations": 3675,
     "donationsReceived": 2570,
     "trophies": 414,
     "builderBaseTrophies": 2812,
     "expLevel": 152
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-11-28T16:43:39.675518+00:00"
+   "last_change": "2026-11-28T17:40:15.560552+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -827,12 +827,12 @@
    "values": {
     "donations": 509,
     "donationsReceived": 53,
-    "trophies": 221,
+    "trophies": 232,
     "builderBaseTrophies": 2384,
     "expLevel": 152
    },
    "first_seen": "2026-11-17T19:58:40.786963+00:00",
-   "last_change": "2026-11-28T05:17:57.555107+00:00"
+   "last_change": "2026-11-28T17:40:15.560552+00:00"
   },
   "#QGUJJGJGG": {
    "name": "Doshi",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T17:10:12.304241+00:00"
+ "updated": "2026-11-28T17:40:15.749935+00:00"
 }
