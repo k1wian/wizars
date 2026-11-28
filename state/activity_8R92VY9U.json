@@ -102,14 +102,14 @@
   "#9PR09PCV": {
    "name": "шах",
    "values": {
-    "donations": 1404,
+    "donations": 1434,
     "donationsReceived": 57,
     "trophies": 0,
     "builderBaseTrophies": 3442,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T10:38:56.193473+00:00"
+   "last_change": "2026-11-28T21:09:39.964154+00:00"
   },
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
@@ -117,23 +117,23 @@
     "donations": 2960,
     "donationsReceived": 6388,
     "trophies": 588,
-    "builderBaseTrophies": 3526,
+    "builderBaseTrophies": 3542,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T21:07:37.502015+00:00"
+   "last_change": "2026-11-28T21:09:39.964154+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
     "donations": 2270,
-    "donationsReceived": 2182,
+    "donationsReceived": 2212,
     "trophies": 549,
     "builderBaseTrophies": 3426,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T20:43:08.210640+00:00"
+   "last_change": "2026-11-28T21:09:39.964154+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T21:07:37.615097+00:00"
+ "updated": "2026-11-28T21:09:40.064670+00:00"
 }
