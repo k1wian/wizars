@@ -65,14 +65,14 @@
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
-    "donations": 1076,
+    "donations": 1079,
     "donationsReceived": 0,
     "trophies": 321,
     "builderBaseTrophies": 3056,
     "expLevel": 174
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T15:42:30.902019+00:00"
+   "last_change": "2026-11-28T18:54:59.932118+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -272,13 +272,13 @@
    "name": "Sənan",
    "values": {
     "donations": 1463,
-    "donationsReceived": 4677,
+    "donationsReceived": 4680,
     "trophies": 274,
     "builderBaseTrophies": 3340,
     "expLevel": 172
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T18:46:46.691498+00:00"
+   "last_change": "2026-11-28T18:54:59.932118+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T18:52:56.680470+00:00"
+ "updated": "2026-11-28T18:55:00.118389+00:00"
 }
