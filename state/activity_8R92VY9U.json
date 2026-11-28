@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 2437,
+    "donations": 2479,
     "donationsReceived": 1245,
     "trophies": 279,
     "builderBaseTrophies": 5077,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T18:57:03.457001+00:00"
+   "last_change": "2026-11-28T22:39:22.435192+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -420,13 +420,13 @@
    "name": "KingsZ",
    "values": {
     "donations": 6647,
-    "donationsReceived": 14372,
+    "donationsReceived": 14414,
     "trophies": 493,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T21:54:44.266313+00:00"
+   "last_change": "2026-11-28T22:39:22.435192+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T22:06:59.044484+00:00"
+ "updated": "2026-11-28T22:39:22.593897+00:00"
 }
