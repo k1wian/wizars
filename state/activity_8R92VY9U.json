@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 3403,
+    "donations": 3405,
     "donationsReceived": 874,
     "trophies": 608,
     "builderBaseTrophies": 3217,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T15:42:30.902019+00:00"
+   "last_change": "2026-11-28T16:43:39.675518+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -186,26 +186,26 @@
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
-    "donations": 499,
+    "donations": 529,
     "donationsReceived": 0,
     "trophies": 413,
     "builderBaseTrophies": 3519,
     "expLevel": 203
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-27T23:39:00.279421+00:00"
+   "last_change": "2026-11-28T16:43:39.675518+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
    "values": {
-    "donations": 3471,
-    "donationsReceived": 8330,
+    "donations": 3526,
+    "donationsReceived": 8403,
     "trophies": 382,
-    "builderBaseTrophies": 3716,
+    "builderBaseTrophies": 3693,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T14:45:05.351085+00:00"
+   "last_change": "2026-11-28T16:43:39.675518+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -420,13 +420,13 @@
    "name": "KingsZ",
    "values": {
     "donations": 6615,
-    "donationsReceived": 14228,
+    "donationsReceived": 14238,
     "trophies": 282,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T15:44:34.324151+00:00"
+   "last_change": "2026-11-28T16:43:39.675518+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -696,14 +696,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 3614,
-    "donationsReceived": 2555,
+    "donations": 3624,
+    "donationsReceived": 2570,
     "trophies": 414,
     "builderBaseTrophies": 2812,
     "expLevel": 152
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-11-28T15:42:30.902019+00:00"
+   "last_change": "2026-11-28T16:43:39.675518+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -837,14 +837,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 654,
-    "donationsReceived": 349,
+    "donations": 710,
+    "donationsReceived": 404,
     "trophies": 137,
     "builderBaseTrophies": 4327,
     "expLevel": 190
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-11-28T09:23:38.885903+00:00"
+   "last_change": "2026-11-28T16:43:39.675518+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T16:09:16.715235+00:00"
+ "updated": "2026-11-28T16:43:39.782470+00:00"
 }
