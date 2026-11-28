@@ -117,11 +117,11 @@
     "donations": 2960,
     "donationsReceived": 6388,
     "trophies": 588,
-    "builderBaseTrophies": 3496,
+    "builderBaseTrophies": 3506,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T21:01:30.184401+00:00"
+   "last_change": "2026-11-28T21:05:35.076312+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -1077,5 +1077,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-28T21:03:32.708476+00:00"
+ "updated": "2026-11-28T21:05:35.188946+00:00"
 }
