@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 2003,
+    "donations": 2019,
     "donationsReceived": 549,
     "trophies": 218,
     "builderBaseTrophies": 4315,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-11-29T07:16:15.982103+00:00"
+   "last_change": "2026-11-29T08:42:42.176668+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 3656,
-    "donationsReceived": 8578,
+    "donationsReceived": 8594,
     "trophies": 382,
     "builderBaseTrophies": 3678,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T08:40:39.293483+00:00"
+   "last_change": "2026-11-29T08:42:42.176668+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T08:40:39.448169+00:00"
+ "updated": "2026-11-29T08:42:42.345637+00:00"
 }
