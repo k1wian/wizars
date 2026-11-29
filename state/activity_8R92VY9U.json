@@ -309,13 +309,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 3631,
-    "donationsReceived": 5459,
+    "donationsReceived": 5460,
     "trophies": 0,
     "builderBaseTrophies": 3503,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T03:29:52.415492+00:00"
+   "last_change": "2026-11-29T03:40:04.971762+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -607,14 +607,14 @@
   "#QQLGR0C9G": {
    "name": "KNYAZ",
    "values": {
-    "donations": 539,
+    "donations": 540,
     "donationsReceived": 587,
     "trophies": 385,
     "builderBaseTrophies": 3897,
     "expLevel": 193
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-11-29T02:10:24.042473+00:00"
+   "last_change": "2026-11-29T03:40:04.971762+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T03:38:02.622829+00:00"
+ "updated": "2026-11-29T03:40:05.095265+00:00"
 }
