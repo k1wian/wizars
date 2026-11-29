@@ -200,12 +200,12 @@
    "values": {
     "donations": 3656,
     "donationsReceived": 8682,
-    "trophies": 392,
+    "trophies": 401,
     "builderBaseTrophies": 3678,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T17:41:39.675139+00:00"
+   "last_change": "2026-11-29T18:53:06.926521+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T18:51:04.272441+00:00"
+ "updated": "2026-11-29T18:53:07.059136+00:00"
 }
