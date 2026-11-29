@@ -18,12 +18,12 @@
    "values": {
     "donations": 2003,
     "donationsReceived": 549,
-    "trophies": 203,
+    "trophies": 218,
     "builderBaseTrophies": 4315,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-11-29T04:34:41.254488+00:00"
+   "last_change": "2026-11-29T07:16:15.982103+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T07:14:13.377709+00:00"
+ "updated": "2026-11-29T07:16:16.100862+00:00"
 }
