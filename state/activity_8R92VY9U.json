@@ -435,14 +435,14 @@
   "#QG0PCCPJ": {
    "name": "данил",
    "values": {
-    "donations": 1346,
+    "donations": 1401,
     "donationsReceived": 0,
     "trophies": 583,
     "builderBaseTrophies": 3293,
     "expLevel": 179
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T10:47:46.690292+00:00"
+   "last_change": "2026-11-29T14:48:59.848676+00:00"
   },
   "#P8RGV2JVY": {
    "name": "Rocks D.Xebec",
@@ -701,13 +701,13 @@
    "name": "rewero",
    "values": {
     "donations": 3678,
-    "donationsReceived": 2728,
+    "donationsReceived": 2783,
     "trophies": 414,
     "builderBaseTrophies": 2818,
     "expLevel": 152
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-11-29T11:32:16.388824+00:00"
+   "last_change": "2026-11-29T14:48:59.848676+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T14:46:57.193819+00:00"
+ "updated": "2026-11-29T14:48:59.982499+00:00"
 }
