@@ -18,12 +18,12 @@
    "values": {
     "donations": 2169,
     "donationsReceived": 549,
-    "trophies": 326,
+    "trophies": 343,
     "builderBaseTrophies": 4315,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-11-29T18:55:09.675989+00:00"
+   "last_change": "2026-11-29T18:57:12.648864+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -201,11 +201,11 @@
     "donations": 3656,
     "donationsReceived": 8800,
     "trophies": 401,
-    "builderBaseTrophies": 3687,
+    "builderBaseTrophies": 3636,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T18:55:09.675989+00:00"
+   "last_change": "2026-11-29T18:57:12.648864+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T18:55:09.827839+00:00"
+ "updated": "2026-11-29T18:57:12.806252+00:00"
 }
