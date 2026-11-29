@@ -828,11 +828,11 @@
     "donations": 509,
     "donationsReceived": 53,
     "trophies": 232,
-    "builderBaseTrophies": 2384,
+    "builderBaseTrophies": 2355,
     "expLevel": 152
    },
    "first_seen": "2026-11-17T19:58:40.786963+00:00",
-   "last_change": "2026-11-28T17:40:15.560552+00:00"
+   "last_change": "2026-11-29T09:31:07.544948+00:00"
   },
   "#QGUJJGJGG": {
    "name": "Doshi",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T09:29:04.701630+00:00"
+ "updated": "2026-11-29T09:31:07.691225+00:00"
 }
