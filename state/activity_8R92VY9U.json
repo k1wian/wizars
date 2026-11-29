@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 4337,
+    "donations": 4377,
     "donationsReceived": 761,
     "trophies": 596,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T19:01:10.061254+00:00"
+   "last_change": "2026-11-29T11:32:16.388824+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -701,13 +701,13 @@
    "name": "rewero",
    "values": {
     "donations": 3678,
-    "donationsReceived": 2688,
+    "donationsReceived": 2728,
     "trophies": 414,
     "builderBaseTrophies": 2818,
     "expLevel": 152
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-11-29T10:51:51.620386+00:00"
+   "last_change": "2026-11-29T11:32:16.388824+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T11:30:14.203213+00:00"
+ "updated": "2026-11-29T11:32:16.492655+00:00"
 }
