@@ -30,12 +30,12 @@
    "values": {
     "donations": 2479,
     "donationsReceived": 1245,
-    "trophies": 335,
+    "trophies": 375,
     "builderBaseTrophies": 5077,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T12:28:50.216008+00:00"
+   "last_change": "2026-11-29T12:30:53.366180+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T12:28:50.372646+00:00"
+ "updated": "2026-11-29T12:30:53.536341+00:00"
 }
