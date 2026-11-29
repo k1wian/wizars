@@ -16,26 +16,26 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 2019,
+    "donations": 2051,
     "donationsReceived": 549,
     "trophies": 218,
     "builderBaseTrophies": 4315,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-11-29T08:42:42.176668+00:00"
+   "last_change": "2026-11-29T17:41:39.675139+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 2479,
+    "donations": 2561,
     "donationsReceived": 1245,
-    "trophies": 387,
+    "trophies": 493,
     "builderBaseTrophies": 5077,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T12:34:59.887326+00:00"
+   "last_change": "2026-11-29T17:41:39.675139+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 2990,
-    "donationsReceived": 6394,
+    "donationsReceived": 6493,
     "trophies": 588,
     "builderBaseTrophies": 3542,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T08:18:07.111721+00:00"
+   "last_change": "2026-11-29T17:41:39.675139+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 3656,
-    "donationsReceived": 8667,
+    "donationsReceived": 8682,
     "trophies": 392,
     "builderBaseTrophies": 3678,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T16:42:39.391082+00:00"
+   "last_change": "2026-11-29T17:41:39.675139+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -843,12 +843,12 @@
    "values": {
     "donations": 711,
     "donationsReceived": 461,
-    "trophies": 495,
+    "trophies": 563,
     "builderBaseTrophies": 4265,
     "expLevel": 190
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-11-29T17:07:07.482254+00:00"
+   "last_change": "2026-11-29T17:41:39.675139+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T17:09:09.929842+00:00"
+ "updated": "2026-11-29T17:41:39.906862+00:00"
 }
