@@ -150,14 +150,14 @@
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
-    "donations": 2360,
+    "donations": 2413,
     "donationsReceived": 2426,
     "trophies": 486,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T17:40:15.560552+00:00"
+   "last_change": "2026-11-29T05:55:09.619648+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -272,13 +272,13 @@
    "name": "Sənan",
    "values": {
     "donations": 1463,
-    "donationsReceived": 4760,
+    "donationsReceived": 4813,
     "trophies": 274,
     "builderBaseTrophies": 3340,
     "expLevel": 172
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T19:01:10.061254+00:00"
+   "last_change": "2026-11-29T05:55:09.619648+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T05:01:20.060548+00:00"
+ "updated": "2026-11-29T05:55:09.814361+00:00"
 }
