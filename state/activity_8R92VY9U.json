@@ -18,12 +18,12 @@
    "values": {
     "donations": 2169,
     "donationsReceived": 549,
-    "trophies": 405,
+    "trophies": 431,
     "builderBaseTrophies": 4315,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-11-29T19:05:24.194194+00:00"
+   "last_change": "2026-11-29T19:09:30.027812+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 2990,
-    "donationsReceived": 6493,
+    "donationsReceived": 6494,
     "trophies": 588,
     "builderBaseTrophies": 3542,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T17:41:39.675139+00:00"
+   "last_change": "2026-11-29T19:09:30.027812+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -384,14 +384,14 @@
   "#LG2LULGQJ": {
    "name": "Enot1k",
    "values": {
-    "donations": 799,
+    "donations": 800,
     "donationsReceived": 383,
-    "trophies": 85,
+    "trophies": 115,
     "builderBaseTrophies": 3003,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-27T18:37:11.000836+00:00"
+   "last_change": "2026-11-29T19:09:30.027812+00:00"
   },
   "#GQGUQJYJ2": {
    "name": "Pt.Sof…ck",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T19:07:27.227809+00:00"
+ "updated": "2026-11-29T19:09:30.211415+00:00"
 }
