@@ -222,14 +222,14 @@
   "#GJLUCQ2CC": {
    "name": "mikki",
    "values": {
-    "donations": 1261,
+    "donations": 1311,
     "donationsReceived": 4667,
     "trophies": 455,
-    "builderBaseTrophies": 3340,
+    "builderBaseTrophies": 3313,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T13:48:33.458723+00:00"
+   "last_change": "2026-11-29T00:56:02.253477+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -309,13 +309,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 3631,
-    "donationsReceived": 5379,
+    "donationsReceived": 5429,
     "trophies": 0,
     "builderBaseTrophies": 3475,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T18:42:40.250647+00:00"
+   "last_change": "2026-11-29T00:56:02.253477+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T00:04:19.490377+00:00"
+ "updated": "2026-11-29T00:56:02.363050+00:00"
 }
