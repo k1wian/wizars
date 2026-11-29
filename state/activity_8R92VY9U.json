@@ -18,12 +18,12 @@
    "values": {
     "donations": 2313,
     "donationsReceived": 549,
-    "trophies": 825,
+    "trophies": 865,
     "builderBaseTrophies": 4315,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-11-29T19:50:25.218523+00:00"
+   "last_change": "2026-11-29T19:52:27.621803+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -832,11 +832,11 @@
     "donations": 509,
     "donationsReceived": 53,
     "trophies": 232,
-    "builderBaseTrophies": 2405,
+    "builderBaseTrophies": 2427,
     "expLevel": 152
    },
    "first_seen": "2026-11-17T19:58:40.786963+00:00",
-   "last_change": "2026-11-29T09:33:10.401284+00:00"
+   "last_change": "2026-11-29T19:52:27.621803+00:00"
   },
   "#QGUJJGJGG": {
    "name": "Doshi",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T19:50:25.320040+00:00"
+ "updated": "2026-11-29T19:52:27.726059+00:00"
 }
