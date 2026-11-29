@@ -78,13 +78,13 @@
    "name": "Ukrop",
    "values": {
     "donations": 3169,
-    "donationsReceived": 3390,
-    "trophies": 615,
+    "donationsReceived": 3448,
+    "trophies": 644,
     "builderBaseTrophies": 3111,
     "expLevel": 198
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T23:37:38.701869+00:00"
+   "last_change": "2026-11-29T09:22:55.772122+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -285,12 +285,12 @@
    "values": {
     "donations": 1619,
     "donationsReceived": 1775,
-    "trophies": 356,
+    "trophies": 381,
     "builderBaseTrophies": 2972,
     "expLevel": 142
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T21:54:44.266313+00:00"
+   "last_change": "2026-11-29T09:22:55.772122+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -419,14 +419,14 @@
   "#9JVVVJGQL": {
    "name": "KingsZ",
    "values": {
-    "donations": 6745,
+    "donations": 6803,
     "donationsReceived": 14503,
     "trophies": 634,
     "builderBaseTrophies": 3310,
-    "expLevel": 201
+    "expLevel": 202
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T08:40:39.293483+00:00"
+   "last_change": "2026-11-29T09:22:55.772122+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T08:44:45.340868+00:00"
+ "updated": "2026-11-29T09:22:55.947234+00:00"
 }
