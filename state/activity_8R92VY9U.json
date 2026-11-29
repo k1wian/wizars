@@ -65,14 +65,14 @@
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
-    "donations": 1079,
+    "donations": 1088,
     "donationsReceived": 0,
     "trophies": 665,
     "builderBaseTrophies": 3056,
     "expLevel": 174
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T19:48:45.100010+00:00"
+   "last_change": "2026-11-29T08:18:07.111721+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -114,14 +114,14 @@
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
    "values": {
-    "donations": 2960,
+    "donations": 2990,
     "donationsReceived": 6394,
     "trophies": 588,
     "builderBaseTrophies": 3542,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T04:34:41.254488+00:00"
+   "last_change": "2026-11-29T08:18:07.111721+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -259,14 +259,14 @@
   "#YC9CG9C9G": {
    "name": "k1wian",
    "values": {
-    "donations": 2852,
+    "donations": 2911,
     "donationsReceived": 294,
     "trophies": 509,
     "builderBaseTrophies": 2951,
     "expLevel": 199
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T23:52:03.184319+00:00"
+   "last_change": "2026-11-29T08:18:07.111721+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
@@ -419,14 +419,14 @@
   "#9JVVVJGQL": {
    "name": "KingsZ",
    "values": {
-    "donations": 6647,
-    "donationsReceived": 14414,
-    "trophies": 493,
+    "donations": 6695,
+    "donationsReceived": 14503,
+    "trophies": 634,
     "builderBaseTrophies": 3310,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T22:39:22.435192+00:00"
+   "last_change": "2026-11-29T08:18:07.111721+00:00"
   },
   "#QG0PCCPJ": {
    "name": "данил",
@@ -838,13 +838,13 @@
    "name": "Doshi",
    "values": {
     "donations": 710,
-    "donationsReceived": 404,
+    "donationsReceived": 461,
     "trophies": 137,
-    "builderBaseTrophies": 4327,
+    "builderBaseTrophies": 4265,
     "expLevel": 190
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-11-28T16:43:39.675518+00:00"
+   "last_change": "2026-11-29T08:18:07.111721+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T07:26:28.434051+00:00"
+ "updated": "2026-11-29T08:18:07.262291+00:00"
 }
