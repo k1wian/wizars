@@ -190,10 +190,10 @@
     "donationsReceived": 0,
     "trophies": 413,
     "builderBaseTrophies": 3519,
-    "expLevel": 203
+    "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T03:23:45.022824+00:00"
+   "last_change": "2026-11-29T03:29:52.415492+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -311,11 +311,11 @@
     "donations": 3631,
     "donationsReceived": 5459,
     "trophies": 0,
-    "builderBaseTrophies": 3504,
+    "builderBaseTrophies": 3503,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T03:27:49.920143+00:00"
+   "last_change": "2026-11-29T03:29:52.415492+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T03:27:50.040651+00:00"
+ "updated": "2026-11-29T03:29:52.528636+00:00"
 }
