@@ -386,12 +386,12 @@
    "values": {
     "donations": 800,
     "donationsReceived": 383,
-    "trophies": 447,
+    "trophies": 487,
     "builderBaseTrophies": 3003,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T19:50:25.218523+00:00"
+   "last_change": "2026-11-29T22:49:22.504127+00:00"
   },
   "#GQGUQJYJ2": {
    "name": "Pt.Sof…ck",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T22:47:19.548419+00:00"
+ "updated": "2026-11-29T22:49:22.698977+00:00"
 }
