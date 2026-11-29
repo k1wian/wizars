@@ -102,14 +102,14 @@
   "#9PR09PCV": {
    "name": "шах",
    "values": {
-    "donations": 1640,
+    "donations": 1690,
     "donationsReceived": 57,
     "trophies": 0,
-    "builderBaseTrophies": 3377,
+    "builderBaseTrophies": 3398,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T06:59:56.051290+00:00"
+   "last_change": "2026-11-29T18:44:50.088978+00:00"
   },
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 1311,
-    "donationsReceived": 4720,
-    "trophies": 455,
+    "donationsReceived": 4770,
+    "trophies": 481,
     "builderBaseTrophies": 3413,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T02:10:24.042473+00:00"
+   "last_change": "2026-11-29T18:44:50.088978+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T18:08:23.389416+00:00"
+ "updated": "2026-11-29T18:44:50.252401+00:00"
 }
