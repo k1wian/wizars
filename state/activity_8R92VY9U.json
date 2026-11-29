@@ -102,14 +102,14 @@
   "#9PR09PCV": {
    "name": "шах",
    "values": {
-    "donations": 1610,
+    "donations": 1640,
     "donationsReceived": 57,
     "trophies": 0,
-    "builderBaseTrophies": 3404,
+    "builderBaseTrophies": 3377,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T21:40:27.249463+00:00"
+   "last_change": "2026-11-29T06:59:56.051290+00:00"
   },
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
@@ -272,13 +272,13 @@
    "name": "Sənan",
    "values": {
     "donations": 1463,
-    "donationsReceived": 4813,
+    "donationsReceived": 4843,
     "trophies": 274,
     "builderBaseTrophies": 3340,
     "expLevel": 172
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T05:55:09.619648+00:00"
+   "last_change": "2026-11-29T06:59:56.051290+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1078,5 +1078,5 @@
    "last_change": "2026-11-28T12:17:50.602969+00:00"
   }
  },
- "updated": "2026-11-29T06:22:01.956831+00:00"
+ "updated": "2026-11-29T06:59:56.167104+00:00"
 }
