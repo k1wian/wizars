@@ -55,12 +55,12 @@
    "values": {
     "donations": 4377,
     "donationsReceived": 761,
-    "trophies": 596,
+    "trophies": 614,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T11:32:16.388824+00:00"
+   "last_change": "2026-11-29T14:44:54.140590+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -189,11 +189,11 @@
     "donations": 559,
     "donationsReceived": 0,
     "trophies": 413,
-    "builderBaseTrophies": 3519,
+    "builderBaseTrophies": 3555,
     "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-29T03:29:52.415492+00:00"
+   "last_change": "2026-11-29T14:44:54.140590+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-29T14:03:59.502190+00:00"
+ "updated": "2026-11-29T14:44:54.295114+00:00"
 }
