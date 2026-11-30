@@ -65,14 +65,14 @@
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
-    "donations": 0,
+    "donations": 48,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3056,
     "expLevel": 174
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T19:38:20.748420+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 0,
-    "donationsReceived": 0,
-    "trophies": 0,
+    "donationsReceived": 48,
+    "trophies": 52,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T19:38:20.748420+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -200,12 +200,12 @@
    "values": {
     "donations": 73,
     "donationsReceived": 0,
-    "trophies": 107,
+    "trophies": 116,
     "builderBaseTrophies": 3680,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T18:50:51.346424+00:00"
+   "last_change": "2026-11-30T19:38:20.748420+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -225,12 +225,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 0,
+    "trophies": 11,
     "builderBaseTrophies": 3413,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T19:38:20.748420+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T18:52:54.721901+00:00"
+ "updated": "2026-11-30T19:38:20.983847+00:00"
 }
