@@ -116,12 +116,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 39,
-    "trophies": 605,
+    "trophies": 0,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T05:51:29.607560+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -152,12 +152,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 486,
+    "trophies": 0,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T05:51:29.607560+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T05:49:26.234067+00:00"
+ "updated": "2026-11-30T05:51:29.793242+00:00"
 }
