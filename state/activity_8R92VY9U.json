@@ -186,26 +186,26 @@
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
-    "donations": 0,
+    "donations": 40,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3555,
     "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:53:33.300536+00:00"
+   "last_change": "2026-11-30T14:44:29.726014+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
    "values": {
-    "donations": 70,
+    "donations": 73,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3680,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T09:04:39.516015+00:00"
+   "last_change": "2026-11-30T14:44:29.726014+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -285,14 +285,14 @@
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
-    "donations": 30,
+    "donations": 35,
     "donationsReceived": 0,
     "trophies": 0,
-    "builderBaseTrophies": 2972,
+    "builderBaseTrophies": 2082,
     "expLevel": 142
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T14:44:29.726014+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -612,13 +612,13 @@
    "name": "KNYAZ",
    "values": {
     "donations": 0,
-    "donationsReceived": 0,
+    "donationsReceived": 48,
     "trophies": 0,
     "builderBaseTrophies": 3944,
     "expLevel": 193
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T14:44:29.726014+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T13:40:41.043983+00:00"
+ "updated": "2026-11-30T14:44:29.895200+00:00"
 }
