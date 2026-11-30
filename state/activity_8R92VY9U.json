@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 0,
+    "donations": 87,
     "donationsReceived": 0,
     "trophies": 10,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T19:44:39.701149+00:00"
+   "last_change": "2026-11-30T20:46:18.504034+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 30,
-    "donationsReceived": 0,
+    "donations": 70,
+    "donationsReceived": 44,
     "trophies": 80,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T20:44:15.323080+00:00"
+   "last_change": "2026-11-30T20:46:18.504034+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -164,12 +164,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 247,
+    "trophies": 275,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T20:44:15.323080+00:00"
+   "last_change": "2026-11-30T20:46:18.504034+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 0,
-    "donationsReceived": 113,
+    "donationsReceived": 196,
     "trophies": 0,
     "builderBaseTrophies": 3340,
     "expLevel": 172
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:59:43.357746+00:00"
+   "last_change": "2026-11-30T20:46:18.504034+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T20:44:15.476957+00:00"
+ "updated": "2026-11-30T20:46:18.645148+00:00"
 }
