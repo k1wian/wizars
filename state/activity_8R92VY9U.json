@@ -128,12 +128,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 559,
+    "trophies": 0,
     "builderBaseTrophies": 3426,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T05:47:22.374586+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -200,12 +200,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 401,
+    "trophies": 0,
     "builderBaseTrophies": 3654,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T05:47:22.374586+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T05:45:19.092742+00:00"
+ "updated": "2026-11-30T05:47:22.574129+00:00"
 }
