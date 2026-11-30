@@ -16,26 +16,26 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 54,
+    "donations": 62,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 4325,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-11-30T16:18:44.571143+00:00"
+   "last_change": "2026-11-30T21:02:45.423214+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 87,
+    "donations": 122,
     "donationsReceived": 0,
-    "trophies": 10,
+    "trophies": 36,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T20:46:18.504034+00:00"
+   "last_change": "2026-11-30T21:02:45.423214+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -54,13 +54,13 @@
    "name": "***Люцифер***",
    "values": {
     "donations": 70,
-    "donationsReceived": 92,
+    "donationsReceived": 133,
     "trophies": 200,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T20:58:39.046932+00:00"
+   "last_change": "2026-11-30T21:02:45.423214+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 0,
-    "donationsReceived": 86,
+    "donationsReceived": 88,
     "trophies": 67,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T20:44:15.323080+00:00"
+   "last_change": "2026-11-30T21:02:45.423214+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T21:00:42.256297+00:00"
+ "updated": "2026-11-30T21:02:45.664304+00:00"
 }
