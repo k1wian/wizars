@@ -102,14 +102,14 @@
   "#9PR09PCV": {
    "name": "шах",
    "values": {
-    "donations": 0,
+    "donations": 15,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3398,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T07:25:44.210139+00:00"
   },
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
@@ -701,13 +701,13 @@
    "name": "rewero",
    "values": {
     "donations": 0,
-    "donationsReceived": 0,
+    "donationsReceived": 15,
     "trophies": 0,
     "builderBaseTrophies": 2818,
     "expLevel": 153
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T07:25:44.210139+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -831,12 +831,12 @@
    "values": {
     "donations": 43,
     "donationsReceived": 0,
-    "trophies": 232,
+    "trophies": 0,
     "builderBaseTrophies": 2389,
     "expLevel": 152
    },
    "first_seen": "2026-11-17T19:58:40.786963+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-11-30T07:25:44.210139+00:00"
   },
   "#QGUJJGJGG": {
    "name": "Doshi",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T06:12:03.940726+00:00"
+ "updated": "2026-11-30T07:25:44.329255+00:00"
 }
