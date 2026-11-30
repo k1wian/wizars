@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 2990,
-    "donationsReceived": 6612,
+    "donationsReceived": 6660,
     "trophies": 605,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T04:03:39.343279+00:00"
+   "last_change": "2026-11-30T04:11:52.970634+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -174,14 +174,14 @@
   "#QP8LPLL80": {
    "name": "Лорд",
    "values": {
-    "donations": 2934,
+    "donations": 2982,
     "donationsReceived": 3934,
     "trophies": 583,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-28T18:42:40.250647+00:00"
+   "last_change": "2026-11-30T04:11:52.970634+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-11-30T04:09:49.784662+00:00"
+ "updated": "2026-11-30T04:11:53.162606+00:00"
 }
