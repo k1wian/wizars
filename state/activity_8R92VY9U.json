@@ -562,12 +562,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 53,
-    "trophies": 64,
+    "trophies": 76,
     "builderBaseTrophies": 2467,
     "expLevel": 145
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T15:05:06.003810+00:00"
+   "last_change": "2026-12-01T19:43:27.579712+00:00"
   },
   "#R28URLR": {
    "name": "Legenda 97",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-01T19:41:19.676441+00:00"
+ "updated": "2026-12-01T19:43:28.812054+00:00"
 }
