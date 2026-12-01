@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 53,
+    "donations": 136,
     "donationsReceived": 0,
     "trophies": 335,
     "builderBaseTrophies": 3217,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T12:44:21.980722+00:00"
+   "last_change": "2026-12-01T17:33:50.485763+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 165,
-    "donationsReceived": 187,
+    "donationsReceived": 270,
     "trophies": 0,
     "builderBaseTrophies": 3427,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T15:03:02.326582+00:00"
+   "last_change": "2026-12-01T17:33:50.485763+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-01T17:31:46.590651+00:00"
+ "updated": "2026-12-01T17:33:50.788461+00:00"
 }
