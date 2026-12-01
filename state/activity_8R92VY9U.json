@@ -162,14 +162,14 @@
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
    "values": {
-    "donations": 180,
+    "donations": 210,
     "donationsReceived": 0,
     "trophies": 475,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T07:15:33.846968+00:00"
+   "last_change": "2026-12-01T10:22:03.553099+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 3,
-    "donationsReceived": 299,
+    "donationsReceived": 329,
     "trophies": 14,
     "builderBaseTrophies": 3340,
     "expLevel": 172
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T10:13:52.043971+00:00"
+   "last_change": "2026-12-01T10:22:03.553099+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-01T10:20:00.335974+00:00"
+ "updated": "2026-12-01T10:22:03.669428+00:00"
 }
