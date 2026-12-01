@@ -30,12 +30,12 @@
    "values": {
     "donations": 177,
     "donationsReceived": 178,
-    "trophies": 75,
+    "trophies": 84,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T17:17:09.655925+00:00"
+   "last_change": "2026-12-01T19:16:32.326599+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 244,
+    "donations": 302,
     "donationsReceived": 133,
-    "trophies": 221,
+    "trophies": 329,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T17:17:09.655925+00:00"
+   "last_change": "2026-12-01T19:16:32.326599+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -128,24 +128,24 @@
    "values": {
     "donations": 179,
     "donationsReceived": 84,
-    "trophies": 26,
+    "trophies": 38,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T12:44:21.980722+00:00"
+   "last_change": "2026-12-01T19:16:32.326599+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
     "donations": 136,
     "donationsReceived": 0,
-    "trophies": 402,
-    "builderBaseTrophies": 3217,
+    "trophies": 482,
+    "builderBaseTrophies": 3213,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T17:42:05.320490+00:00"
+   "last_change": "2026-12-01T19:16:32.326599+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -288,11 +288,11 @@
     "donations": 35,
     "donationsReceived": 0,
     "trophies": 0,
-    "builderBaseTrophies": 2082,
+    "builderBaseTrophies": 2144,
     "expLevel": 143
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T15:03:02.326582+00:00"
+   "last_change": "2026-12-01T19:16:32.326599+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -638,12 +638,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 10,
+    "trophies": 18,
     "builderBaseTrophies": 2795,
     "expLevel": 137
    },
    "first_seen": "2026-11-15T16:51:17.847706+00:00",
-   "last_change": "2026-12-01T10:09:41.794918+00:00"
+   "last_change": "2026-12-01T19:16:32.326599+00:00"
   },
   "#YGLJCCYR9": {
    "name": "Di_MaS_malou_",
@@ -842,13 +842,13 @@
    "name": "Doshi",
    "values": {
     "donations": 104,
-    "donationsReceived": 172,
+    "donationsReceived": 230,
     "trophies": 29,
     "builderBaseTrophies": 4253,
     "expLevel": 190
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-01T15:05:06.003810+00:00"
+   "last_change": "2026-12-01T19:16:32.326599+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-01T17:42:05.513442+00:00"
+ "updated": "2026-12-01T19:16:32.568860+00:00"
 }
