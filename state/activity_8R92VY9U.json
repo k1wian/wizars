@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 122,
-    "donationsReceived": 89,
+    "donations": 177,
+    "donationsReceived": 178,
     "trophies": 75,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T15:05:06.003810+00:00"
+   "last_change": "2026-12-01T17:17:09.655925+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 155,
+    "donations": 244,
     "donationsReceived": 133,
-    "trophies": 213,
+    "trophies": 221,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T15:03:02.326582+00:00"
+   "last_change": "2026-12-01T17:17:09.655925+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -200,12 +200,12 @@
    "values": {
     "donations": 144,
     "donationsReceived": 176,
-    "trophies": 156,
+    "trophies": 177,
     "builderBaseTrophies": 3673,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T15:03:02.326582+00:00"
+   "last_change": "2026-12-01T17:17:09.655925+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 0,
-    "donationsReceived": 103,
+    "donationsReceived": 158,
     "trophies": 48,
     "builderBaseTrophies": 3413,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T12:44:21.980722+00:00"
+   "last_change": "2026-12-01T17:17:09.655925+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -613,12 +613,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 53,
-    "trophies": 27,
+    "trophies": 67,
     "builderBaseTrophies": 3944,
     "expLevel": 194
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-12-01T04:56:48.508177+00:00"
+   "last_change": "2026-12-01T17:17:09.655925+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-01T15:29:48.683400+00:00"
+ "updated": "2026-12-01T17:17:09.867595+00:00"
 }
