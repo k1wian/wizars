@@ -29,13 +29,13 @@
    "name": "B.O.T",
    "values": {
     "donations": 122,
-    "donationsReceived": 0,
+    "donationsReceived": 59,
     "trophies": 75,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T00:32:17.363064+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 140,
+    "donations": 155,
     "donationsReceived": 133,
-    "trophies": 200,
+    "trophies": 213,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T10:09:41.794918+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -188,24 +188,24 @@
    "values": {
     "donations": 97,
     "donationsReceived": 0,
-    "trophies": 38,
+    "trophies": 53,
     "builderBaseTrophies": 3555,
     "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T10:09:41.794918+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
    "values": {
     "donations": 144,
-    "donationsReceived": 161,
+    "donationsReceived": 176,
     "trophies": 156,
     "builderBaseTrophies": 3673,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T12:44:21.980722+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -263,12 +263,12 @@
    "values": {
     "donations": 53,
     "donationsReceived": 0,
-    "trophies": 485,
+    "trophies": 497,
     "builderBaseTrophies": 2951,
     "expLevel": 199
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T02:43:21.957446+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
@@ -289,10 +289,10 @@
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 2082,
-    "expLevel": 142
+    "expLevel": 143
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T14:44:29.726014+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 53,
+    "donations": 165,
     "donationsReceived": 187,
     "trophies": 0,
     "builderBaseTrophies": 3427,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T10:09:41.794918+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -561,13 +561,13 @@
    "name": "*Kurama*",
    "values": {
     "donations": 0,
-    "donationsReceived": 0,
-    "trophies": 0,
+    "donationsReceived": 53,
+    "trophies": 24,
     "builderBaseTrophies": 2467,
     "expLevel": 145
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:53:33.300536+00:00"
+   "last_change": "2026-12-01T15:03:02.326582+00:00"
   },
   "#R28URLR": {
    "name": "Legenda 97",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-01T13:11:08.326761+00:00"
+ "updated": "2026-12-01T15:03:02.498322+00:00"
 }
