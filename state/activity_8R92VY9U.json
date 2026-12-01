@@ -67,12 +67,12 @@
    "values": {
     "donations": 128,
     "donationsReceived": 0,
-    "trophies": 125,
+    "trophies": 165,
     "builderBaseTrophies": 3056,
-    "expLevel": 174
+    "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T19:33:04.171996+00:00"
+   "last_change": "2026-12-01T19:37:11.638201+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-01T19:35:08.080846+00:00"
+ "updated": "2026-12-01T19:37:11.896646+00:00"
 }
