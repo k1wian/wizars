@@ -53,26 +53,26 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 419,
+    "donations": 474,
     "donationsReceived": 133,
-    "trophies": 409,
+    "trophies": 436,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T06:02:47.618481+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
     "donations": 128,
     "donationsReceived": 0,
-    "trophies": 174,
+    "trophies": 210,
     "builderBaseTrophies": 3056,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T23:35:37.503353+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -164,12 +164,12 @@
    "values": {
     "donations": 260,
     "donationsReceived": 0,
-    "trophies": 475,
+    "trophies": 488,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T04:16:09.973385+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 159,
-    "donationsReceived": 263,
+    "donationsReceived": 264,
     "trophies": 177,
     "builderBaseTrophies": 3661,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T06:02:47.618481+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -265,22 +265,22 @@
     "donationsReceived": 0,
     "trophies": 497,
     "builderBaseTrophies": 2951,
-    "expLevel": 199
+    "expLevel": 200
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T15:03:02.326582+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
    "values": {
     "donations": 3,
-    "donationsReceived": 359,
+    "donationsReceived": 409,
     "trophies": 14,
     "builderBaseTrophies": 3340,
-    "expLevel": 172
+    "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T12:44:21.980722+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 205,
+    "donations": 255,
     "donationsReceived": 320,
     "trophies": 0,
     "builderBaseTrophies": 3427,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T04:16:09.973385+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 104,
-    "donationsReceived": 230,
-    "trophies": 29,
+    "donations": 105,
+    "donationsReceived": 285,
+    "trophies": 59,
     "builderBaseTrophies": 4253,
     "expLevel": 190
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-01T19:16:32.326599+00:00"
+   "last_change": "2026-12-02T09:02:01.639930+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-02T06:29:41.809428+00:00"
+ "updated": "2026-12-02T09:02:01.758348+00:00"
 }
