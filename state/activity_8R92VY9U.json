@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 145,
+    "donations": 170,
     "donationsReceived": 343,
     "trophies": 74,
     "builderBaseTrophies": 4253,
     "expLevel": 190
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-02T11:46:24.189706+00:00"
+   "last_change": "2026-12-02T14:19:03.485313+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1087,14 +1087,14 @@
    "name": "Frost",
    "values": {
     "donations": 51,
-    "donationsReceived": 4,
+    "donationsReceived": 29,
     "trophies": 388,
     "builderBaseTrophies": 3967,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-02T14:00:35.956107+00:00"
+   "last_change": "2026-12-02T14:19:03.485313+00:00"
   }
  },
- "updated": "2026-12-02T14:17:00.668789+00:00"
+ "updated": "2026-12-02T14:19:03.630657+00:00"
 }
