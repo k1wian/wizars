@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 177,
+    "donations": 272,
     "donationsReceived": 178,
-    "trophies": 104,
+    "trophies": 228,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T03:49:23.035712+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 504,
+    "donations": 825,
     "donationsReceived": 133,
-    "trophies": 436,
+    "trophies": 687,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T12:02:45.164112+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 10,
-    "donationsReceived": 80,
-    "trophies": 12,
+    "donationsReceived": 377,
+    "trophies": 145,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T18:26:04.605459+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -138,26 +138,26 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 136,
+    "donations": 190,
     "donationsReceived": 0,
     "trophies": 539,
-    "builderBaseTrophies": 3213,
+    "builderBaseTrophies": 3332,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T18:51:42.970151+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
-    "donations": 61,
+    "donations": 141,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T16:39:53.395787+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 279,
-    "donationsReceived": 437,
-    "trophies": 203,
-    "builderBaseTrophies": 3679,
+    "donationsReceived": 641,
+    "trophies": 254,
+    "builderBaseTrophies": 3691,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T16:39:53.395787+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -261,14 +261,14 @@
   "#YC9CG9C9G": {
    "name": "k1wian",
    "values": {
-    "donations": 61,
-    "donationsReceived": 57,
+    "donations": 93,
+    "donationsReceived": 117,
     "trophies": 516,
     "builderBaseTrophies": 2951,
     "expLevel": 200
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T19:02:11.844637+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
@@ -700,14 +700,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 282,
+    "donations": 371,
     "donationsReceived": 338,
     "trophies": 0,
     "builderBaseTrophies": 2783,
     "expLevel": 153
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-02T18:51:42.970151+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1087,14 +1087,14 @@
    "name": "Frost",
    "values": {
     "donations": 116,
-    "donationsReceived": 114,
-    "trophies": 428,
+    "donationsReceived": 224,
+    "trophies": 548,
     "builderBaseTrophies": 3967,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-02T19:02:11.844637+00:00"
+   "last_change": "2026-12-02T20:58:45.488179+00:00"
   }
  },
- "updated": "2026-12-02T19:16:56.363755+00:00"
+ "updated": "2026-12-02T20:58:45.662132+00:00"
 }
