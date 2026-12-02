@@ -201,11 +201,11 @@
     "donations": 224,
     "donationsReceived": 437,
     "trophies": 203,
-    "builderBaseTrophies": 3654,
+    "builderBaseTrophies": 3669,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T12:13:02.444031+00:00"
+   "last_change": "2026-12-02T14:00:35.956107+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -223,14 +223,14 @@
   "#GJLUCQ2CC": {
    "name": "mikki",
    "values": {
-    "donations": 0,
-    "donationsReceived": 173,
-    "trophies": 71,
+    "donations": 2,
+    "donationsReceived": 223,
+    "trophies": 100,
     "builderBaseTrophies": 3413,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T06:02:47.618481+00:00"
+   "last_change": "2026-12-02T14:00:35.956107+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -313,11 +313,11 @@
     "donations": 255,
     "donationsReceived": 370,
     "trophies": 0,
-    "builderBaseTrophies": 3396,
+    "builderBaseTrophies": 3400,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T11:46:24.189706+00:00"
+   "last_change": "2026-12-02T14:00:35.956107+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -700,14 +700,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 280,
+    "donations": 282,
     "donationsReceived": 283,
     "trophies": 0,
     "builderBaseTrophies": 2783,
     "expLevel": 153
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-02T11:46:24.189706+00:00"
+   "last_change": "2026-12-02T14:00:35.956107+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1086,15 +1086,15 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 1,
-    "donationsReceived": 0,
-    "trophies": 108,
+    "donations": 51,
+    "donationsReceived": 4,
+    "trophies": 388,
     "builderBaseTrophies": 3967,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-02T12:13:02.444031+00:00"
+   "last_change": "2026-12-02T14:00:35.956107+00:00"
   }
  },
- "updated": "2026-12-02T12:13:02.564454+00:00"
+ "updated": "2026-12-02T14:00:36.099263+00:00"
 }
