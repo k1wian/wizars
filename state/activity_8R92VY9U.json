@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 302,
+    "donations": 419,
     "donationsReceived": 133,
     "trophies": 409,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T19:22:44.795645+00:00"
+   "last_change": "2026-12-02T06:02:47.618481+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -78,13 +78,13 @@
    "name": "Ukrop",
    "values": {
     "donations": 0,
-    "donationsReceived": 143,
+    "donationsReceived": 173,
     "trophies": 33,
     "builderBaseTrophies": 3111,
     "expLevel": 198
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T04:03:48.067432+00:00"
+   "last_change": "2026-12-02T06:02:47.618481+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -198,14 +198,14 @@
   "#GLYP9PJJ9": {
    "name": "GAS",
    "values": {
-    "donations": 144,
-    "donationsReceived": 176,
+    "donations": 159,
+    "donationsReceived": 263,
     "trophies": 177,
-    "builderBaseTrophies": 3673,
+    "builderBaseTrophies": 3661,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T17:17:09.655925+00:00"
+   "last_change": "2026-12-02T06:02:47.618481+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 0,
-    "donationsReceived": 158,
-    "trophies": 60,
+    "donationsReceived": 173,
+    "trophies": 71,
     "builderBaseTrophies": 3413,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T21:39:10.570897+00:00"
+   "last_change": "2026-12-02T06:02:47.618481+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -562,12 +562,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 53,
-    "trophies": 100,
+    "trophies": 118,
     "builderBaseTrophies": 2467,
     "expLevel": 145
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T21:49:28.071186+00:00"
+   "last_change": "2026-12-02T06:02:47.618481+00:00"
   },
   "#R28URLR": {
    "name": "Legenda 97",
@@ -1084,5 +1084,5 @@
    "left_at": "2026-11-29T10:25:19.499980+00:00"
   }
  },
- "updated": "2026-12-02T04:16:10.200161+00:00"
+ "updated": "2026-12-02T06:02:47.823525+00:00"
 }
