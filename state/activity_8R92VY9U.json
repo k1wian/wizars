@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 307,
+    "donations": 366,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-03T18:54:03.675282+00:00"
+   "last_change": "2026-12-03T19:19:46.717739+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -1087,13 +1087,13 @@
    "name": "Frost",
    "values": {
     "donations": 162,
-    "donationsReceived": 377,
+    "donationsReceived": 436,
     "trophies": 578,
     "builderBaseTrophies": 3966,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T19:07:04.886876+00:00"
+   "last_change": "2026-12-03T19:19:46.717739+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-03T19:17:41.118000+00:00"
+ "updated": "2026-12-03T19:19:46.905280+00:00"
 }
