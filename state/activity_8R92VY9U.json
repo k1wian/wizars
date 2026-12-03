@@ -263,12 +263,12 @@
    "values": {
     "donations": 93,
     "donationsReceived": 117,
-    "trophies": 516,
+    "trophies": 531,
     "builderBaseTrophies": 2951,
     "expLevel": 200
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T20:58:45.488179+00:00"
+   "last_change": "2026-12-03T11:54:35.384904+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 305,
-    "donationsReceived": 420,
+    "donationsReceived": 470,
     "trophies": 0,
     "builderBaseTrophies": 3387,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T06:15:01.810544+00:00"
+   "last_change": "2026-12-03T11:54:35.384904+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -700,14 +700,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 371,
+    "donations": 421,
     "donationsReceived": 338,
     "trophies": 11,
     "builderBaseTrophies": 2783,
     "expLevel": 153
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-03T09:12:34.332050+00:00"
+   "last_change": "2026-12-03T11:54:35.384904+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1096,5 +1096,5 @@
    "last_change": "2026-12-03T09:12:34.332050+00:00"
   }
  },
- "updated": "2026-12-03T09:39:28.694857+00:00"
+ "updated": "2026-12-03T11:54:35.561241+00:00"
 }
