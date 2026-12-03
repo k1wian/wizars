@@ -174,14 +174,14 @@
   "#QP8LPLL80": {
    "name": "Лорд",
    "values": {
-    "donations": 90,
+    "donations": 122,
     "donationsReceived": 184,
     "trophies": 355,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T16:45:49.668237+00:00"
+   "last_change": "2026-12-03T16:47:58.324096+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 320,
-    "donationsReceived": 697,
+    "donationsReceived": 769,
     "trophies": 254,
     "builderBaseTrophies": 3691,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T16:43:15.343579+00:00"
+   "last_change": "2026-12-03T16:47:58.324096+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -700,14 +700,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 519,
+    "donations": 559,
     "donationsReceived": 409,
     "trophies": 131,
     "builderBaseTrophies": 2783,
     "expLevel": 154
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-03T16:45:49.668237+00:00"
+   "last_change": "2026-12-03T16:47:58.324096+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-03T16:45:50.252827+00:00"
+ "updated": "2026-12-03T16:47:58.946161+00:00"
 }
