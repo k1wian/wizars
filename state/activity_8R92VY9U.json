@@ -126,14 +126,14 @@
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
-    "donations": 336,
+    "donations": 337,
     "donationsReceived": 84,
     "trophies": 48,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T19:00:18.547420+00:00"
+   "last_change": "2026-12-03T19:07:04.886876+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -447,14 +447,14 @@
   "#P8RGV2JVY": {
    "name": "Rocks D.Xebec",
    "values": {
-    "donations": 0,
+    "donations": 58,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3097,
     "expLevel": 212
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-11-30T05:45:18.885874+00:00"
+   "last_change": "2026-12-03T19:07:04.886876+00:00"
   },
   "#2LYVVJGJR": {
    "name": "$DiMoN$",
@@ -1087,13 +1087,13 @@
    "name": "Frost",
    "values": {
     "donations": 162,
-    "donationsReceived": 318,
+    "donationsReceived": 377,
     "trophies": 578,
     "builderBaseTrophies": 3966,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T19:00:18.547420+00:00"
+   "last_change": "2026-12-03T19:07:04.886876+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-03T19:04:54.212427+00:00"
+ "updated": "2026-12-03T19:07:05.083021+00:00"
 }
