@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 279,
-    "donationsReceived": 642,
+    "donationsReceived": 697,
     "trophies": 254,
     "builderBaseTrophies": 3691,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T21:05:11.611311+00:00"
+   "last_change": "2026-12-03T12:11:10.916515+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1086,15 +1086,15 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 206,
+    "donations": 261,
     "donationsReceived": 224,
     "trophies": 578,
     "builderBaseTrophies": 3967,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T09:12:34.332050+00:00"
+   "last_change": "2026-12-03T12:11:10.916515+00:00"
   }
  },
- "updated": "2026-12-03T12:09:06.859821+00:00"
+ "updated": "2026-12-03T12:11:11.101656+00:00"
 }
