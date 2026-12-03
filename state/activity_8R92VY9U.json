@@ -435,14 +435,14 @@
   "#QG0PCCPJ": {
    "name": "данил",
    "values": {
-    "donations": 41,
+    "donations": 44,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3276,
     "expLevel": 180
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T11:46:24.189706+00:00"
+   "last_change": "2026-12-03T12:19:28.410394+00:00"
   },
   "#P8RGV2JVY": {
    "name": "Rocks D.Xebec",
@@ -1087,14 +1087,14 @@
    "name": "Frost",
    "values": {
     "donations": 261,
-    "donationsReceived": 224,
+    "donationsReceived": 227,
     "trophies": 578,
     "builderBaseTrophies": 3966,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T12:15:19.635481+00:00"
+   "last_change": "2026-12-03T12:19:28.410394+00:00"
   }
  },
- "updated": "2026-12-03T12:17:24.263919+00:00"
+ "updated": "2026-12-03T12:19:28.619445+00:00"
 }
