@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 272,
-    "donationsReceived": 178,
+    "donations": 273,
+    "donationsReceived": 267,
     "trophies": 228,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T20:58:45.488179+00:00"
+   "last_change": "2026-12-03T00:54:25.975466+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 10,
-    "donationsReceived": 488,
+    "donationsReceived": 489,
     "trophies": 189,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T22:50:20.252501+00:00"
+   "last_change": "2026-12-03T00:54:25.975466+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -1086,15 +1086,15 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 117,
+    "donations": 206,
     "donationsReceived": 224,
     "trophies": 548,
     "builderBaseTrophies": 3967,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-02T21:05:11.611311+00:00"
+   "last_change": "2026-12-03T00:54:25.975466+00:00"
   }
  },
- "updated": "2026-12-02T23:17:08.815994+00:00"
+ "updated": "2026-12-03T00:54:26.161024+00:00"
 }
