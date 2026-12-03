@@ -126,14 +126,14 @@
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
-    "donations": 179,
+    "donations": 233,
     "donationsReceived": 84,
     "trophies": 38,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-01T19:16:32.326599+00:00"
+   "last_change": "2026-12-03T14:00:54.036625+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -174,14 +174,14 @@
   "#QP8LPLL80": {
    "name": "Лорд",
    "values": {
-    "donations": 18,
+    "donations": 48,
     "donationsReceived": 184,
     "trophies": 344,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T09:12:34.332050+00:00"
+   "last_change": "2026-12-03T14:00:54.036625+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -275,12 +275,12 @@
    "values": {
     "donations": 3,
     "donationsReceived": 491,
-    "trophies": 23,
+    "trophies": 39,
     "builderBaseTrophies": 3340,
     "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T16:39:53.395787+00:00"
+   "last_change": "2026-12-03T14:00:54.036625+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1086,15 +1086,27 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 261,
-    "donationsReceived": 227,
+    "donations": 294,
+    "donationsReceived": 311,
     "trophies": 578,
     "builderBaseTrophies": 3966,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T12:19:28.410394+00:00"
+   "last_change": "2026-12-03T14:00:54.036625+00:00"
+  },
+  "#YUG8GCLGP": {
+   "name": "timka☆♤",
+   "values": {
+    "donations": 0,
+    "donationsReceived": 33,
+    "trophies": 0,
+    "builderBaseTrophies": 2879,
+    "expLevel": 205
+   },
+   "first_seen": "2026-12-03T14:00:54.036625+00:00",
+   "last_change": "2026-12-03T14:00:54.036625+00:00"
   }
  },
- "updated": "2026-12-03T12:21:32.840463+00:00"
+ "updated": "2026-12-03T14:00:54.468266+00:00"
 }
