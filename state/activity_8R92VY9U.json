@@ -176,12 +176,12 @@
    "values": {
     "donations": 18,
     "donationsReceived": 184,
-    "trophies": 80,
+    "trophies": 139,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T18:51:42.970151+00:00"
+   "last_change": "2026-12-03T06:15:01.810544+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 2,
-    "donationsReceived": 223,
+    "donationsReceived": 281,
     "trophies": 100,
     "builderBaseTrophies": 3413,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T14:00:35.956107+00:00"
+   "last_change": "2026-12-03T06:15:01.810544+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -285,14 +285,14 @@
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
-    "donations": 85,
+    "donations": 143,
     "donationsReceived": 0,
     "trophies": 0,
-    "builderBaseTrophies": 2144,
+    "builderBaseTrophies": 2213,
     "expLevel": 143
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T03:32:10.593799+00:00"
+   "last_change": "2026-12-03T06:15:01.810544+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -313,11 +313,11 @@
     "donations": 305,
     "donationsReceived": 420,
     "trophies": 0,
-    "builderBaseTrophies": 3400,
+    "builderBaseTrophies": 3387,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T03:32:10.593799+00:00"
+   "last_change": "2026-12-03T06:15:01.810544+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1096,5 +1096,5 @@
    "last_change": "2026-12-03T00:54:25.975466+00:00"
   }
  },
- "updated": "2026-12-03T03:59:04.647443+00:00"
+ "updated": "2026-12-03T06:15:09.281557+00:00"
 }
