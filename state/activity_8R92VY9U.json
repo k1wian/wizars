@@ -126,14 +126,14 @@
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
-    "donations": 263,
+    "donations": 264,
     "donationsReceived": 84,
     "trophies": 48,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T16:54:25.990092+00:00"
+   "last_change": "2026-12-03T17:02:54.610687+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -701,13 +701,13 @@
    "name": "rewero",
    "values": {
     "donations": 559,
-    "donationsReceived": 480,
-    "trophies": 171,
+    "donationsReceived": 481,
+    "trophies": 211,
     "builderBaseTrophies": 2783,
     "expLevel": 154
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-03T16:54:25.990092+00:00"
+   "last_change": "2026-12-03T17:02:54.610687+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-03T17:00:48.010736+00:00"
+ "updated": "2026-12-03T17:02:55.231010+00:00"
 }
