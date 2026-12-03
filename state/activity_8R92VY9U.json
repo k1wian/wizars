@@ -77,14 +77,14 @@
   "#LLUUPVJQ9": {
    "name": "Ukrop",
    "values": {
-    "donations": 111,
+    "donations": 116,
     "donationsReceived": 228,
-    "trophies": 90,
+    "trophies": 160,
     "builderBaseTrophies": 3111,
     "expLevel": 198
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-02T21:09:24.476399+00:00"
+   "last_change": "2026-12-03T22:45:08.055340+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -141,11 +141,11 @@
     "donations": 250,
     "donationsReceived": 0,
     "trophies": 558,
-    "builderBaseTrophies": 3329,
+    "builderBaseTrophies": 3364,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T21:01:44.552168+00:00"
+   "last_change": "2026-12-03T22:45:08.055340+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -225,12 +225,12 @@
    "values": {
     "donations": 2,
     "donationsReceived": 281,
-    "trophies": 121,
+    "trophies": 222,
     "builderBaseTrophies": 3413,
     "expLevel": 178
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T16:43:15.343579+00:00"
+   "last_change": "2026-12-03T22:45:08.055340+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -1087,13 +1087,13 @@
    "name": "Frost",
    "values": {
     "donations": 198,
-    "donationsReceived": 436,
+    "donationsReceived": 441,
     "trophies": 578,
     "builderBaseTrophies": 3966,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T20:59:38.825845+00:00"
+   "last_change": "2026-12-03T22:45:08.055340+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-03T21:24:38.112806+00:00"
+ "updated": "2026-12-03T22:45:08.272607+00:00"
 }
