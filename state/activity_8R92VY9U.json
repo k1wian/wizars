@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 10,
-    "donationsReceived": 631,
+    "donationsReceived": 632,
     "trophies": 189,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T20:59:38.825845+00:00"
+   "last_change": "2026-12-03T21:01:44.552168+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 249,
+    "donations": 250,
     "donationsReceived": 0,
     "trophies": 558,
     "builderBaseTrophies": 3329,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T16:43:15.343579+00:00"
+   "last_change": "2026-12-03T21:01:44.552168+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-03T20:59:39.012142+00:00"
+ "updated": "2026-12-03T21:01:44.748928+00:00"
 }
