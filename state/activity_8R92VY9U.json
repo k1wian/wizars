@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 855,
+    "donations": 885,
     "donationsReceived": 133,
     "trophies": 696,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T16:43:15.343579+00:00"
+   "last_change": "2026-12-03T19:00:18.547420+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -126,14 +126,14 @@
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
-    "donations": 296,
+    "donations": 336,
     "donationsReceived": 84,
     "trophies": 48,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T18:56:09.112757+00:00"
+   "last_change": "2026-12-03T19:00:18.547420+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -560,14 +560,14 @@
   "#LYCPGUU2V": {
    "name": "*Kurama*",
    "values": {
-    "donations": 0,
+    "donations": 17,
     "donationsReceived": 53,
     "trophies": 145,
     "builderBaseTrophies": 2467,
     "expLevel": 145
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T18:56:09.112757+00:00"
+   "last_change": "2026-12-03T19:00:18.547420+00:00"
   },
   "#R28URLR": {
    "name": "Legenda 97",
@@ -1087,13 +1087,13 @@
    "name": "Frost",
    "values": {
     "donations": 162,
-    "donationsReceived": 231,
+    "donationsReceived": 318,
     "trophies": 578,
     "builderBaseTrophies": 3966,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T18:56:09.112757+00:00"
+   "last_change": "2026-12-03T19:00:18.547420+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-03T18:58:14.008275+00:00"
+ "updated": "2026-12-03T19:00:18.790225+00:00"
 }
