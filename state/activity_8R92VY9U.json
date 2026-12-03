@@ -176,12 +176,12 @@
    "values": {
     "donations": 18,
     "donationsReceived": 184,
-    "trophies": 139,
+    "trophies": 344,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T06:15:01.810544+00:00"
+   "last_change": "2026-12-03T09:12:34.332050+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -225,12 +225,12 @@
    "values": {
     "donations": 2,
     "donationsReceived": 281,
-    "trophies": 100,
+    "trophies": 108,
     "builderBaseTrophies": 3413,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T06:15:01.810544+00:00"
+   "last_change": "2026-12-03T09:12:34.332050+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -702,12 +702,12 @@
    "values": {
     "donations": 371,
     "donationsReceived": 338,
-    "trophies": 0,
+    "trophies": 11,
     "builderBaseTrophies": 2783,
     "expLevel": 153
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-02T20:58:45.488179+00:00"
+   "last_change": "2026-12-03T09:12:34.332050+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1088,13 +1088,13 @@
    "values": {
     "donations": 206,
     "donationsReceived": 224,
-    "trophies": 548,
+    "trophies": 578,
     "builderBaseTrophies": 3967,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-03T00:54:25.975466+00:00"
+   "last_change": "2026-12-03T09:12:34.332050+00:00"
   }
  },
- "updated": "2026-12-03T06:40:17.740469+00:00"
+ "updated": "2026-12-03T09:12:34.505188+00:00"
 }
