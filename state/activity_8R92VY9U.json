@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 305,
-    "donationsReceived": 356,
+    "donations": 360,
+    "donationsReceived": 445,
     "trophies": 359,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T12:39:40.120032+00:00"
+   "last_change": "2026-12-04T17:57:38.487719+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 1286,
+    "donations": 1316,
     "donationsReceived": 133,
     "trophies": 746,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T16:56:48.746048+00:00"
+   "last_change": "2026-12-04T17:57:38.487719+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -78,13 +78,13 @@
    "name": "Ukrop",
    "values": {
     "donations": 116,
-    "donationsReceived": 316,
+    "donationsReceived": 371,
     "trophies": 160,
     "builderBaseTrophies": 3111,
     "expLevel": 198
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T08:48:15.066295+00:00"
+   "last_change": "2026-12-04T17:57:38.487719+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 336,
+    "donations": 395,
     "donationsReceived": 673,
     "trophies": 0,
     "builderBaseTrophies": 3387,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T15:35:43.084430+00:00"
+   "last_change": "2026-12-04T17:57:38.487719+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T17:21:54.213179+00:00"
+ "updated": "2026-12-04T17:57:38.701289+00:00"
 }
