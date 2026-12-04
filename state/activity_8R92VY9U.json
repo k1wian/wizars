@@ -164,12 +164,12 @@
    "values": {
     "donations": 308,
     "donationsReceived": 0,
-    "trophies": 488,
+    "trophies": 513,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T05:06:39.684268+00:00"
+   "last_change": "2026-12-04T12:52:02.822242+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T12:49:59.228633+00:00"
+ "updated": "2026-12-04T12:52:02.963525+00:00"
 }
