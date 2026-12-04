@@ -141,11 +141,11 @@
     "donations": 302,
     "donationsReceived": 0,
     "trophies": 566,
-    "builderBaseTrophies": 3351,
+    "builderBaseTrophies": 3401,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T20:41:40.605200+00:00"
+   "last_change": "2026-12-04T20:43:46.207746+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T20:41:40.835699+00:00"
+ "updated": "2026-12-04T20:43:46.424237+00:00"
 }
