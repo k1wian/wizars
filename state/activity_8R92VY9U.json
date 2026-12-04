@@ -65,26 +65,26 @@
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
-    "donations": 183,
+    "donations": 223,
     "donationsReceived": 0,
     "trophies": 533,
     "builderBaseTrophies": 3056,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T16:43:15.343579+00:00"
+   "last_change": "2026-12-04T07:17:45.824948+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
    "values": {
     "donations": 116,
-    "donationsReceived": 228,
+    "donationsReceived": 268,
     "trophies": 160,
     "builderBaseTrophies": 3111,
     "expLevel": 198
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T22:45:08.055340+00:00"
+   "last_change": "2026-12-04T07:17:45.824948+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -128,12 +128,12 @@
    "values": {
     "donations": 337,
     "donationsReceived": 84,
-    "trophies": 48,
+    "trophies": 57,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T19:07:04.886876+00:00"
+   "last_change": "2026-12-04T07:17:45.824948+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T06:22:33.531234+00:00"
+ "updated": "2026-12-04T07:17:46.006010+00:00"
 }
