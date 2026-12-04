@@ -189,11 +189,11 @@
     "donations": 97,
     "donationsReceived": 0,
     "trophies": 337,
-    "builderBaseTrophies": 3555,
+    "builderBaseTrophies": 3597,
     "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T20:59:38.825845+00:00"
+   "last_change": "2026-12-04T03:17:42.493342+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -562,12 +562,12 @@
    "values": {
     "donations": 17,
     "donationsReceived": 136,
-    "trophies": 244,
+    "trophies": 268,
     "builderBaseTrophies": 2467,
     "expLevel": 145
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T20:59:38.825845+00:00"
+   "last_change": "2026-12-04T03:17:42.493342+00:00"
   },
   "#R28URLR": {
    "name": "Legenda 97",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T01:38:28.265630+00:00"
+ "updated": "2026-12-04T03:17:42.674248+00:00"
 }
