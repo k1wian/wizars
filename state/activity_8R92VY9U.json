@@ -29,13 +29,13 @@
    "name": "B.O.T",
    "values": {
     "donations": 360,
-    "donationsReceived": 445,
-    "trophies": 466,
+    "donationsReceived": 534,
+    "trophies": 506,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T21:47:19.810846+00:00"
+   "last_change": "2026-12-04T22:24:44.545441+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 145,
+    "donations": 234,
     "donationsReceived": 0,
     "trophies": 578,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-04T21:22:23.898477+00:00"
+   "last_change": "2026-12-04T22:24:44.545441+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T21:47:19.959832+00:00"
+ "updated": "2026-12-04T22:24:44.691510+00:00"
 }
