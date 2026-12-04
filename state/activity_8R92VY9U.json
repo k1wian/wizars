@@ -946,12 +946,12 @@
    "values": {
     "donations": 62,
     "donationsReceived": 0,
-    "trophies": 216,
+    "trophies": 244,
     "builderBaseTrophies": 2942,
     "expLevel": 188
    },
    "first_seen": "2026-11-21T20:36:38.744493+00:00",
-   "last_change": "2026-12-04T17:03:02.180450+00:00"
+   "last_change": "2026-12-04T17:05:12.221915+00:00"
   },
   "#QLLV2YQ8Y": {
    "name": "Юля",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T17:03:02.639961+00:00"
+ "updated": "2026-12-04T17:05:12.393820+00:00"
 }
