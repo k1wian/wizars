@@ -30,12 +30,12 @@
    "values": {
     "donations": 305,
     "donationsReceived": 356,
-    "trophies": 345,
+    "trophies": 359,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T20:59:38.825845+00:00"
+   "last_change": "2026-12-04T12:39:40.120032+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -140,12 +140,12 @@
    "values": {
     "donations": 250,
     "donationsReceived": 0,
-    "trophies": 558,
+    "trophies": 566,
     "builderBaseTrophies": 3364,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-03T22:45:08.055340+00:00"
+   "last_change": "2026-12-04T12:39:40.120032+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 361,
-    "donationsReceived": 1046,
+    "donationsReceived": 1047,
     "trophies": 313,
     "builderBaseTrophies": 3644,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T11:31:05.423528+00:00"
+   "last_change": "2026-12-04T12:39:40.120032+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 287,
-    "donationsReceived": 441,
+    "donations": 0,
+    "donationsReceived": 0,
     "trophies": 578,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-04T11:28:51.883842+00:00"
+   "last_change": "2026-12-04T12:39:40.120032+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T11:53:57.669653+00:00"
+ "updated": "2026-12-04T12:39:40.249971+00:00"
 }
