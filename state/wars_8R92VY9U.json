@@ -2488,7 +2488,7 @@
   "kind": "cwl",
   "opponent": "Garuda Army",
   "end": "20261204T154312.000Z",
-  "state": "inWar",
+  "state": "warEnded",
   "attacks_per_member": 1,
   "members": {
    "#828Y2YJYJ": {
