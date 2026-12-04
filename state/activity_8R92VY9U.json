@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 372,
+    "donations": 455,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-04T05:08:43.997574+00:00"
+   "last_change": "2026-12-04T19:04:13.963052+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 42,
-    "donationsReceived": 742,
+    "donationsReceived": 829,
     "trophies": 204,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T16:56:48.746048+00:00"
+   "last_change": "2026-12-04T19:04:13.963052+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -151,25 +151,25 @@
    "name": "пидос-барабос",
    "values": {
     "donations": 142,
-    "donationsReceived": 0,
+    "donationsReceived": 83,
     "trophies": 10,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T05:06:39.684268+00:00"
+   "last_change": "2026-12-04T19:04:13.963052+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
    "values": {
-    "donations": 308,
+    "donations": 386,
     "donationsReceived": 0,
     "trophies": 513,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T12:52:02.822242+00:00"
+   "last_change": "2026-12-04T19:04:13.963052+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -186,14 +186,14 @@
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
-    "donations": 97,
-    "donationsReceived": 0,
+    "donations": 147,
+    "donationsReceived": 83,
     "trophies": 346,
     "builderBaseTrophies": 3597,
     "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T08:48:15.066295+00:00"
+   "last_change": "2026-12-04T19:04:13.963052+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 88,
+    "donations": 130,
     "donationsReceived": 0,
     "trophies": 578,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-04T16:56:48.746048+00:00"
+   "last_change": "2026-12-04T19:04:13.963052+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T18:23:24.968654+00:00"
+ "updated": "2026-12-04T19:04:14.531079+00:00"
 }
