@@ -200,12 +200,12 @@
    "values": {
     "donations": 361,
     "donationsReceived": 1047,
-    "trophies": 313,
+    "trophies": 336,
     "builderBaseTrophies": 3644,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T12:39:40.120032+00:00"
+   "last_change": "2026-12-04T14:14:15.483988+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -832,11 +832,11 @@
     "donations": 125,
     "donationsReceived": 0,
     "trophies": 0,
-    "builderBaseTrophies": 2389,
+    "builderBaseTrophies": 2444,
     "expLevel": 153
    },
    "first_seen": "2026-11-17T19:58:40.786963+00:00",
-   "last_change": "2026-12-04T08:48:15.066295+00:00"
+   "last_change": "2026-12-04T14:14:15.483988+00:00"
   },
   "#QGUJJGJGG": {
    "name": "Doshi",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T13:06:28.103789+00:00"
+ "updated": "2026-12-04T14:14:15.645141+00:00"
 }
