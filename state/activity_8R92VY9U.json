@@ -114,14 +114,14 @@
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
    "values": {
-    "donations": 10,
-    "donationsReceived": 687,
+    "donations": 42,
+    "donationsReceived": 688,
     "trophies": 204,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T06:18:22.867967+00:00"
+   "last_change": "2026-12-04T15:54:30.295836+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -198,14 +198,14 @@
   "#GLYP9PJJ9": {
    "name": "GAS",
    "values": {
-    "donations": 361,
-    "donationsReceived": 1135,
+    "donations": 362,
+    "donationsReceived": 1167,
     "trophies": 336,
     "builderBaseTrophies": 3644,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T15:35:43.084430+00:00"
+   "last_change": "2026-12-04T15:54:30.295836+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T15:52:25.003450+00:00"
+ "updated": "2026-12-04T15:54:30.527406+00:00"
 }
