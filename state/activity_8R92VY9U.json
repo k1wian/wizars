@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 366,
+    "donations": 372,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-03T19:19:46.717739+00:00"
+   "last_change": "2026-12-04T05:08:43.997574+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 10,
-    "donationsReceived": 681,
+    "donationsReceived": 687,
     "trophies": 189,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T05:06:39.684268+00:00"
+   "last_change": "2026-12-04T05:08:43.997574+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T05:06:39.857376+00:00"
+ "updated": "2026-12-04T05:08:44.189022+00:00"
 }
