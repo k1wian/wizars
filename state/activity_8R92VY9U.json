@@ -275,12 +275,12 @@
    "values": {
     "donations": 56,
     "donationsReceived": 491,
-    "trophies": 39,
+    "trophies": 59,
     "builderBaseTrophies": 3340,
     "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T15:41:57.277802+00:00"
+   "last_change": "2026-12-04T18:17:00.056520+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T18:14:51.409344+00:00"
+ "updated": "2026-12-04T18:17:00.649588+00:00"
 }
