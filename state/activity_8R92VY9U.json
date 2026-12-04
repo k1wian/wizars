@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 42,
-    "donationsReceived": 829,
+    "donationsReceived": 830,
     "trophies": 204,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T19:04:13.963052+00:00"
+   "last_change": "2026-12-04T19:10:38.308187+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -150,14 +150,14 @@
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
-    "donations": 142,
+    "donations": 143,
     "donationsReceived": 83,
     "trophies": 10,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T19:04:13.963052+00:00"
+   "last_change": "2026-12-04T19:10:38.308187+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-04T19:08:31.639981+00:00"
+ "updated": "2026-12-04T19:10:38.745553+00:00"
 }
