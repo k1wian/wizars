@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 42,
-    "donationsReceived": 879,
+    "donationsReceived": 880,
     "trophies": 246,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T05:11:41.205702+00:00"
+   "last_change": "2026-12-05T05:58:19.604303+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -285,14 +285,14 @@
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
-    "donations": 143,
+    "donations": 144,
     "donationsReceived": 0,
     "trophies": 54,
-    "builderBaseTrophies": 2213,
+    "builderBaseTrophies": 2256,
     "expLevel": 143
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T02:01:45.515255+00:00"
+   "last_change": "2026-12-05T05:58:19.604303+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-03T16:43:15.343579+00:00"
   }
  },
- "updated": "2026-12-05T05:24:07.517877+00:00"
+ "updated": "2026-12-05T05:58:19.766218+00:00"
 }
