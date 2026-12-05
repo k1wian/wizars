@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 360,
+    "donations": 418,
     "donationsReceived": 534,
     "trophies": 506,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T22:24:44.545441+00:00"
+   "last_change": "2026-12-05T12:55:33.115529+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 549,
-    "donationsReceived": 673,
+    "donationsReceived": 754,
     "trophies": 0,
     "builderBaseTrophies": 3382,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T10:51:11.543660+00:00"
+   "last_change": "2026-12-05T12:55:33.115529+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 212,
-    "donationsReceived": 343,
+    "donations": 293,
+    "donationsReceived": 401,
     "trophies": 87,
     "builderBaseTrophies": 4270,
-    "expLevel": 190
+    "expLevel": 191
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-04T21:22:23.898477+00:00"
+   "last_change": "2026-12-05T12:55:33.115529+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1088,12 +1088,12 @@
    "values": {
     "donations": 23,
     "donationsReceived": 218,
-    "trophies": 578,
+    "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-05T11:48:53.127220+00:00"
+   "last_change": "2026-12-05T12:55:33.115529+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-05T10:51:11.543660+00:00"
   }
  },
- "updated": "2026-12-05T12:14:02.209016+00:00"
+ "updated": "2026-12-05T12:55:33.352585+00:00"
 }
