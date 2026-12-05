@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 418,
+    "donations": 535,
     "donationsReceived": 534,
     "trophies": 506,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T12:55:33.115529+00:00"
+   "last_change": "2026-12-05T15:19:36.691796+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 4,
-    "donationsReceived": 281,
+    "donationsReceived": 398,
     "trophies": 249,
     "builderBaseTrophies": 3413,
     "expLevel": 178
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T08:30:45.474235+00:00"
+   "last_change": "2026-12-05T15:19:36.691796+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T15:13:21.956527+00:00"
   }
  },
- "updated": "2026-12-05T15:17:31.774712+00:00"
+ "updated": "2026-12-05T15:19:36.853877+00:00"
 }
