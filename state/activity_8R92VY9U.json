@@ -102,14 +102,14 @@
   "#9PR09PCV": {
    "name": "шах",
    "values": {
-    "donations": 167,
+    "donations": 250,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3331,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T08:48:15.066295+00:00"
+   "last_change": "2026-12-05T17:35:25.681262+00:00"
   },
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 322,
-    "donationsReceived": 272,
+    "donationsReceived": 355,
     "trophies": 406,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T17:18:50.307306+00:00"
+   "last_change": "2026-12-05T17:35:25.681262+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T16:18:52.034314+00:00"
   }
  },
- "updated": "2026-12-05T17:33:22.096127+00:00"
+ "updated": "2026-12-05T17:35:25.807086+00:00"
 }
