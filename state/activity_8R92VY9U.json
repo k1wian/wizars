@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 456,
+    "donations": 463,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-05T15:13:21.956527+00:00"
+   "last_change": "2026-12-05T16:18:52.034314+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 1662,
+    "donations": 1828,
     "donationsReceived": 133,
     "trophies": 746,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T15:13:21.956527+00:00"
+   "last_change": "2026-12-05T16:18:52.034314+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -139,13 +139,13 @@
    "name": "GANNIK",
    "values": {
     "donations": 468,
-    "donationsReceived": 0,
+    "donationsReceived": 118,
     "trophies": 566,
     "builderBaseTrophies": 3401,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T14:10:09.958173+00:00"
+   "last_change": "2026-12-05T16:18:52.034314+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -162,14 +162,14 @@
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
    "values": {
-    "donations": 386,
+    "donations": 418,
     "donationsReceived": 0,
     "trophies": 513,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T19:04:13.963052+00:00"
+   "last_change": "2026-12-05T16:18:52.034314+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 362,
-    "donationsReceived": 1366,
+    "donationsReceived": 1453,
     "trophies": 349,
     "builderBaseTrophies": 3563,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T11:11:46.245004+00:00"
+   "last_change": "2026-12-05T16:18:52.034314+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1114,11 +1114,11 @@
     "donationsReceived": 30,
     "trophies": 0,
     "builderBaseTrophies": 0,
-    "expLevel": 9
+    "expLevel": 10
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-05T15:38:18.500287+00:00"
+   "last_change": "2026-12-05T16:18:52.034314+00:00"
   }
  },
- "updated": "2026-12-05T15:38:18.979546+00:00"
+ "updated": "2026-12-05T16:18:52.191619+00:00"
 }
