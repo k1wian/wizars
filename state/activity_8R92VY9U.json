@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 57,
-    "donationsReceived": 574,
+    "donationsReceived": 604,
     "trophies": 59,
     "builderBaseTrophies": 3340,
     "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T14:08:04.925421+00:00"
+   "last_change": "2026-12-05T14:12:15.239674+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 23,
+    "donations": 53,
     "donationsReceived": 218,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-05T12:55:33.115529+00:00"
+   "last_change": "2026-12-05T14:12:15.239674+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T14:10:09.958173+00:00"
   }
  },
- "updated": "2026-12-05T14:10:10.153795+00:00"
+ "updated": "2026-12-05T14:12:15.422578+00:00"
 }
