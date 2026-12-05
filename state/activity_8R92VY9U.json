@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 458,
+    "donations": 468,
     "donationsReceived": 0,
     "trophies": 566,
     "builderBaseTrophies": 3401,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T14:03:54.975954+00:00"
+   "last_change": "2026-12-05T14:10:09.958173+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -1111,14 +1111,14 @@
    "name": "GANNIK_1",
    "values": {
     "donations": 0,
-    "donationsReceived": 10,
+    "donationsReceived": 20,
     "trophies": 0,
     "builderBaseTrophies": 0,
     "expLevel": 7
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-05T14:03:54.975954+00:00"
+   "last_change": "2026-12-05T14:10:09.958173+00:00"
   }
  },
- "updated": "2026-12-05T14:08:05.108451+00:00"
+ "updated": "2026-12-05T14:10:10.153795+00:00"
 }
