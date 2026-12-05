@@ -78,13 +78,13 @@
    "name": "Ukrop",
    "values": {
     "donations": 116,
-    "donationsReceived": 371,
-    "trophies": 160,
+    "donationsReceived": 411,
+    "trophies": 200,
     "builderBaseTrophies": 3111,
     "expLevel": 198
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T17:57:38.487719+00:00"
+   "last_change": "2026-12-05T14:03:54.975954+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -126,26 +126,26 @@
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
-    "donations": 376,
+    "donations": 416,
     "donationsReceived": 167,
     "trophies": 57,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T10:51:11.543660+00:00"
+   "last_change": "2026-12-05T14:03:54.975954+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 448,
+    "donations": 458,
     "donationsReceived": 0,
     "trophies": 566,
     "builderBaseTrophies": 3401,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T11:48:53.127220+00:00"
+   "last_change": "2026-12-05T14:03:54.975954+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -1106,7 +1106,19 @@
    },
    "first_seen": "2026-12-03T14:00:54.036625+00:00",
    "last_change": "2026-12-05T10:51:11.543660+00:00"
+  },
+  "#R9GCQVU00": {
+   "name": "GANNIK_1",
+   "values": {
+    "donations": 0,
+    "donationsReceived": 10,
+    "trophies": 0,
+    "builderBaseTrophies": 0,
+    "expLevel": 7
+   },
+   "first_seen": "2026-12-05T14:03:54.975954+00:00",
+   "last_change": "2026-12-05T14:03:54.975954+00:00"
   }
  },
- "updated": "2026-12-05T13:20:42.369568+00:00"
+ "updated": "2026-12-05T14:03:55.174022+00:00"
 }
