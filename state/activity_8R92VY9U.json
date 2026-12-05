@@ -16,26 +16,26 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 463,
+    "donations": 626,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-05T16:18:52.034314+00:00"
+   "last_change": "2026-12-05T19:28:00.250420+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
     "donations": 535,
     "donationsReceived": 534,
-    "trophies": 519,
+    "trophies": 543,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T15:29:59.678241+00:00"
+   "last_change": "2026-12-05T19:28:00.250420+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 521,
+    "donations": 571,
     "donationsReceived": 118,
     "trophies": 577,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T17:41:38.808348+00:00"
+   "last_change": "2026-12-05T19:28:00.250420+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -286,13 +286,13 @@
    "name": "чвв",
    "values": {
     "donations": 145,
-    "donationsReceived": 0,
-    "trophies": 174,
+    "donationsReceived": 219,
+    "trophies": 565,
     "builderBaseTrophies": 2256,
     "expLevel": 143
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T18:38:17.305831+00:00"
+   "last_change": "2026-12-05T19:28:00.250420+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -384,14 +384,14 @@
   "#LG2LULGQJ": {
    "name": "Enot1k",
    "values": {
-    "donations": 32,
+    "donations": 38,
     "donationsReceived": 0,
-    "trophies": 69,
+    "trophies": 229,
     "builderBaseTrophies": 3003,
     "expLevel": 176
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T18:29:56.896952+00:00"
+   "last_change": "2026-12-05T19:28:00.250420+00:00"
   },
   "#GQGUQJYJ2": {
    "name": "Pt.Sof…ck",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T18:15:21.118864+00:00"
   }
  },
- "updated": "2026-12-05T18:40:22.320521+00:00"
+ "updated": "2026-12-05T19:28:00.457875+00:00"
 }
