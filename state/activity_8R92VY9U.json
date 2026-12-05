@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 626,
+    "donations": 736,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-05T19:28:00.250420+00:00"
+   "last_change": "2026-12-05T20:22:32.629306+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -121,7 +121,8 @@
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T10:51:11.543660+00:00"
+   "last_change": "2026-12-05T10:51:11.543660+00:00",
+   "left_at": "2026-12-05T20:22:32.629306+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -138,26 +139,26 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 571,
+    "donations": 623,
     "donationsReceived": 118,
     "trophies": 577,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T19:28:00.250420+00:00"
+   "last_change": "2026-12-05T20:22:32.629306+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
     "donations": 192,
-    "donationsReceived": 249,
-    "trophies": 45,
+    "donationsReceived": 329,
+    "trophies": 97,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T18:15:21.118864+00:00"
+   "last_change": "2026-12-05T20:22:32.629306+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -1086,14 +1087,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 53,
+    "donations": 69,
     "donationsReceived": 121,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-05T18:15:21.118864+00:00"
+   "last_change": "2026-12-05T20:22:32.629306+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1111,14 +1112,14 @@
    "name": "GANNIK_1",
    "values": {
     "donations": 0,
-    "donationsReceived": 40,
+    "donationsReceived": 50,
     "trophies": 0,
     "builderBaseTrophies": 0,
     "expLevel": 11
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-05T18:15:21.118864+00:00"
+   "last_change": "2026-12-05T20:22:32.629306+00:00"
   }
  },
- "updated": "2026-12-05T19:53:10.349593+00:00"
+ "updated": "2026-12-05T20:22:32.792761+00:00"
 }
