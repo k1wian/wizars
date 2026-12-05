@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 455,
+    "donations": 456,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-04T19:04:13.963052+00:00"
+   "last_change": "2026-12-05T15:13:21.956527+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 1492,
+    "donations": 1662,
     "donationsReceived": 133,
     "trophies": 746,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T09:50:40.405203+00:00"
+   "last_change": "2026-12-05T15:13:21.956527+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 632,
-    "donationsReceived": 754,
+    "donationsReceived": 804,
     "trophies": 0,
     "builderBaseTrophies": 3382,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T14:08:04.925421+00:00"
+   "last_change": "2026-12-05T15:13:21.956527+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 53,
-    "donationsReceived": 218,
+    "donations": 10,
+    "donationsReceived": 121,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-05T14:12:15.239674+00:00"
+   "last_change": "2026-12-05T15:13:21.956527+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1111,14 +1111,14 @@
    "name": "GANNIK_1",
    "values": {
     "donations": 0,
-    "donationsReceived": 20,
+    "donationsReceived": 30,
     "trophies": 0,
     "builderBaseTrophies": 0,
-    "expLevel": 7
+    "expLevel": 8
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-05T14:10:09.958173+00:00"
+   "last_change": "2026-12-05T15:13:21.956527+00:00"
   }
  },
- "updated": "2026-12-05T14:28:55.796921+00:00"
+ "updated": "2026-12-05T15:13:22.118901+00:00"
 }
