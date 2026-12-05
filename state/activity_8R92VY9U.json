@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 3,
-    "donationsReceived": 88,
-    "trophies": 326,
+    "donationsReceived": 140,
+    "trophies": 366,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-05T20:43:24.814321+00:00"
+   "last_change": "2026-12-05T23:13:26.906327+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 682,
+    "donations": 733,
     "donationsReceived": 118,
     "trophies": 577,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T22:37:29.888512+00:00"
+   "last_change": "2026-12-05T23:13:26.906327+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -225,12 +225,12 @@
    "values": {
     "donations": 4,
     "donationsReceived": 398,
-    "trophies": 249,
+    "trophies": 262,
     "builderBaseTrophies": 3413,
     "expLevel": 178
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T15:19:36.691796+00:00"
+   "last_change": "2026-12-05T23:13:26.906327+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 293,
+    "donations": 294,
     "donationsReceived": 401,
     "trophies": 87,
-    "builderBaseTrophies": 4270,
+    "builderBaseTrophies": 4250,
     "expLevel": 191
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-05T12:55:33.115529+00:00"
+   "last_change": "2026-12-05T23:13:26.906327+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T21:17:57.939916+00:00"
   }
  },
- "updated": "2026-12-05T22:41:40.390259+00:00"
+ "updated": "2026-12-05T23:13:27.077918+00:00"
 }
