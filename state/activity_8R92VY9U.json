@@ -114,14 +114,14 @@
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
    "values": {
-    "donations": 0,
-    "donationsReceived": 0,
+    "donations": 3,
+    "donationsReceived": 4,
     "trophies": 326,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-05T20:39:14.735591+00:00"
+   "last_change": "2026-12-05T20:41:19.863099+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -273,14 +273,14 @@
   "#GQP0CLC82": {
    "name": "Sənan",
    "values": {
-    "donations": 57,
-    "donationsReceived": 604,
+    "donations": 61,
+    "donationsReceived": 607,
     "trophies": 59,
     "builderBaseTrophies": 3340,
     "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T14:12:15.239674+00:00"
+   "last_change": "2026-12-05T20:41:19.863099+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T20:22:32.629306+00:00"
   }
  },
- "updated": "2026-12-05T20:39:14.896310+00:00"
+ "updated": "2026-12-05T20:41:20.007430+00:00"
 }
