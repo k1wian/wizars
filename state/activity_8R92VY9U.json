@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 736,
+    "donations": 900,
     "donationsReceived": 64,
     "trophies": 0,
     "builderBaseTrophies": 4420,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-05T20:22:32.629306+00:00"
+   "last_change": "2026-12-05T20:43:24.814321+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 3,
-    "donationsReceived": 4,
+    "donationsReceived": 88,
     "trophies": 326,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-05T20:41:19.863099+00:00"
+   "last_change": "2026-12-05T20:43:24.814321+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 61,
-    "donationsReceived": 607,
+    "donationsReceived": 687,
     "trophies": 59,
     "builderBaseTrophies": 3340,
     "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T20:41:19.863099+00:00"
+   "last_change": "2026-12-05T20:43:24.814321+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T20:22:32.629306+00:00"
   }
  },
- "updated": "2026-12-05T20:41:20.007430+00:00"
+ "updated": "2026-12-05T20:43:24.965553+00:00"
 }
