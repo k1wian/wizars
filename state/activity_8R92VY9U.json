@@ -386,12 +386,12 @@
    "values": {
     "donations": 32,
     "donationsReceived": 0,
-    "trophies": 49,
+    "trophies": 69,
     "builderBaseTrophies": 3003,
     "expLevel": 176
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T21:22:23.898477+00:00"
+   "last_change": "2026-12-05T18:29:56.896952+00:00"
   },
   "#GQGUQJYJ2": {
    "name": "Pt.Sof…ck",
@@ -946,12 +946,12 @@
    "values": {
     "donations": 62,
     "donationsReceived": 0,
-    "trophies": 256,
+    "trophies": 296,
     "builderBaseTrophies": 2942,
     "expLevel": 189
    },
    "first_seen": "2026-11-21T20:36:38.744493+00:00",
-   "last_change": "2026-12-05T18:19:31.698416+00:00"
+   "last_change": "2026-12-05T18:29:56.896952+00:00"
   },
   "#QLLV2YQ8Y": {
    "name": "Юля",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T18:15:21.118864+00:00"
   }
  },
- "updated": "2026-12-05T18:27:51.870976+00:00"
+ "updated": "2026-12-05T18:29:57.062487+00:00"
 }
