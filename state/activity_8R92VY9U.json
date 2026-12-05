@@ -114,15 +114,14 @@
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
    "values": {
-    "donations": 42,
-    "donationsReceived": 1104,
+    "donations": 0,
+    "donationsReceived": 0,
     "trophies": 286,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
-   "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T10:51:11.543660+00:00",
-   "left_at": "2026-12-05T20:22:32.629306+00:00"
+   "first_seen": "2026-12-05T20:35:04.344697+00:00",
+   "last_change": "2026-12-05T20:35:04.344697+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -1121,5 +1120,5 @@
    "last_change": "2026-12-05T20:22:32.629306+00:00"
   }
  },
- "updated": "2026-12-05T20:32:59.488893+00:00"
+ "updated": "2026-12-05T20:35:04.525325+00:00"
 }
