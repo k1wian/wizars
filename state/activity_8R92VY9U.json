@@ -138,26 +138,26 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 468,
+    "donations": 521,
     "donationsReceived": 118,
     "trophies": 577,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T17:18:50.307306+00:00"
+   "last_change": "2026-12-05T17:41:38.808348+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
     "donations": 192,
-    "donationsReceived": 166,
+    "donationsReceived": 219,
     "trophies": 45,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T09:50:40.405203+00:00"
+   "last_change": "2026-12-05T17:41:38.808348+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T16:18:52.034314+00:00"
   }
  },
- "updated": "2026-12-05T17:39:34.603068+00:00"
+ "updated": "2026-12-05T17:41:38.925817+00:00"
 }
