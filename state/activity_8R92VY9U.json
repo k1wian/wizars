@@ -1086,15 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 240,
+    "donations": 0,
     "donationsReceived": 0,
     "trophies": 578,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
-   "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-05T08:37:00.730588+00:00",
-   "left_at": "2026-12-05T08:39:05.637427+00:00"
+   "first_seen": "2026-12-05T08:47:26.690630+00:00",
+   "last_change": "2026-12-05T08:47:26.690630+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1109,5 +1108,5 @@
    "last_change": "2026-12-05T08:30:45.474235+00:00"
   }
  },
- "updated": "2026-12-05T08:45:21.660261+00:00"
+ "updated": "2026-12-05T08:47:26.853548+00:00"
 }
