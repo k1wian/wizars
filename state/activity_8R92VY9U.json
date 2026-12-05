@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 57,
-    "donationsReceived": 491,
+    "donationsReceived": 574,
     "trophies": 59,
     "builderBaseTrophies": 3340,
     "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T06:17:00.234681+00:00"
+   "last_change": "2026-12-05T14:08:04.925421+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 549,
+    "donations": 632,
     "donationsReceived": 754,
     "trophies": 0,
     "builderBaseTrophies": 3382,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T12:55:33.115529+00:00"
+   "last_change": "2026-12-05T14:08:04.925421+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T14:03:54.975954+00:00"
   }
  },
- "updated": "2026-12-05T14:06:00.278342+00:00"
+ "updated": "2026-12-05T14:08:05.108451+00:00"
 }
