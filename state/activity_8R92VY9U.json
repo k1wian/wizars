@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 362,
-    "donationsReceived": 1311,
+    "donationsReceived": 1351,
     "trophies": 349,
     "builderBaseTrophies": 3563,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T10:51:11.543660+00:00"
+   "last_change": "2026-12-05T11:09:42.934096+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -435,14 +435,14 @@
   "#QG0PCCPJ": {
    "name": "данил",
    "values": {
-    "donations": 84,
+    "donations": 124,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3276,
     "expLevel": 180
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T15:56:35.708784+00:00"
+   "last_change": "2026-12-05T11:09:42.934096+00:00"
   },
   "#P8RGV2JVY": {
    "name": "Rocks D.Xebec",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-05T10:51:11.543660+00:00"
   }
  },
- "updated": "2026-12-05T11:07:39.440298+00:00"
+ "updated": "2026-12-05T11:09:43.024739+00:00"
 }
