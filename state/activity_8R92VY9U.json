@@ -140,12 +140,12 @@
    "values": {
     "donations": 468,
     "donationsReceived": 118,
-    "trophies": 566,
+    "trophies": 577,
     "builderBaseTrophies": 3401,
-    "expLevel": 191
+    "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T16:18:52.034314+00:00"
+   "last_change": "2026-12-05T17:18:50.307306+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -176,12 +176,12 @@
    "values": {
     "donations": 322,
     "donationsReceived": 272,
-    "trophies": 395,
+    "trophies": 406,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T10:51:11.543660+00:00"
+   "last_change": "2026-12-05T17:18:50.307306+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 632,
-    "donationsReceived": 804,
+    "donationsReceived": 805,
     "trophies": 0,
     "builderBaseTrophies": 3382,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T15:13:21.956527+00:00"
+   "last_change": "2026-12-05T17:18:50.307306+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 10,
+    "donations": 11,
     "donationsReceived": 121,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-05T15:13:21.956527+00:00"
+   "last_change": "2026-12-05T17:18:50.307306+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T16:18:52.034314+00:00"
   }
  },
- "updated": "2026-12-05T16:43:49.431819+00:00"
+ "updated": "2026-12-05T17:18:50.434768+00:00"
 }
