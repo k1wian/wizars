@@ -287,12 +287,12 @@
    "values": {
     "donations": 145,
     "donationsReceived": 0,
-    "trophies": 94,
+    "trophies": 134,
     "builderBaseTrophies": 2256,
     "expLevel": 143
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T18:34:07.427351+00:00"
+   "last_change": "2026-12-05T18:36:12.305860+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -946,12 +946,12 @@
    "values": {
     "donations": 62,
     "donationsReceived": 0,
-    "trophies": 336,
+    "trophies": 350,
     "builderBaseTrophies": 2942,
     "expLevel": 189
    },
    "first_seen": "2026-11-21T20:36:38.744493+00:00",
-   "last_change": "2026-12-05T18:32:02.056854+00:00"
+   "last_change": "2026-12-05T18:36:12.305860+00:00"
   },
   "#QLLV2YQ8Y": {
    "name": "Юля",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T18:15:21.118864+00:00"
   }
  },
- "updated": "2026-12-05T18:34:07.561411+00:00"
+ "updated": "2026-12-05T18:36:12.459266+00:00"
 }
