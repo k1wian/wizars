@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 1444,
+    "donations": 1492,
     "donationsReceived": 133,
     "trophies": 746,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T07:10:04.369319+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -115,49 +115,49 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 42,
-    "donationsReceived": 967,
-    "trophies": 246,
+    "donationsReceived": 1025,
+    "trophies": 286,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T08:37:00.730588+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
-    "donations": 337,
+    "donations": 375,
     "donationsReceived": 84,
     "trophies": 57,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T07:17:45.824948+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 302,
+    "donations": 324,
     "donationsReceived": 0,
     "trophies": 566,
     "builderBaseTrophies": 3401,
     "expLevel": 191
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-04T20:43:46.207746+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
     "donations": 192,
-    "donationsReceived": 83,
-    "trophies": 10,
+    "donationsReceived": 166,
+    "trophies": 45,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T05:07:32.400435+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -285,14 +285,14 @@
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
-    "donations": 144,
+    "donations": 145,
     "donationsReceived": 0,
     "trophies": 54,
     "builderBaseTrophies": 2256,
     "expLevel": 143
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T05:58:19.604303+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -829,14 +829,14 @@
   "#L8CUYRQVY": {
    "name": "キツネanime",
    "values": {
-    "donations": 125,
+    "donations": 181,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 2444,
     "expLevel": 153
    },
    "first_seen": "2026-11-17T19:58:40.786963+00:00",
-   "last_change": "2026-12-04T14:14:15.483988+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#QGUJJGJGG": {
    "name": "Doshi",
@@ -1086,27 +1086,27 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 0,
-    "donationsReceived": 0,
+    "donations": 8,
+    "donationsReceived": 94,
     "trophies": 578,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-05T08:47:26.690630+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
    "values": {
-    "donations": 0,
+    "donations": 62,
     "donationsReceived": 163,
     "trophies": 0,
     "builderBaseTrophies": 2879,
     "expLevel": 205
    },
    "first_seen": "2026-12-03T14:00:54.036625+00:00",
-   "last_change": "2026-12-05T08:30:45.474235+00:00"
+   "last_change": "2026-12-05T09:50:40.405203+00:00"
   }
  },
- "updated": "2026-12-05T08:55:47.660775+00:00"
+ "updated": "2026-12-05T09:50:40.504170+00:00"
 }
