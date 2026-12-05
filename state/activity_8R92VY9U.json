@@ -29,13 +29,13 @@
    "name": "B.O.T",
    "values": {
     "donations": 535,
-    "donationsReceived": 534,
-    "trophies": 623,
+    "donationsReceived": 593,
+    "trophies": 663,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T22:35:24.906885+00:00"
+   "last_change": "2026-12-05T22:37:29.888512+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 623,
+    "donations": 682,
     "donationsReceived": 118,
     "trophies": 577,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T20:22:32.629306+00:00"
+   "last_change": "2026-12-05T22:37:29.888512+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T21:17:57.939916+00:00"
   }
  },
- "updated": "2026-12-05T22:35:25.054023+00:00"
+ "updated": "2026-12-05T22:37:30.038930+00:00"
 }
