@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 42,
-    "donationsReceived": 961,
+    "donationsReceived": 967,
     "trophies": 246,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T06:17:00.234681+00:00"
+   "last_change": "2026-12-05T08:37:00.730588+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 234,
+    "donations": 240,
     "donationsReceived": 0,
     "trophies": 578,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-02T12:13:02.444031+00:00",
-   "last_change": "2026-12-04T22:24:44.545441+00:00"
+   "last_change": "2026-12-05T08:37:00.730588+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1108,5 +1108,5 @@
    "last_change": "2026-12-05T08:30:45.474235+00:00"
   }
  },
- "updated": "2026-12-05T08:34:55.778249+00:00"
+ "updated": "2026-12-05T08:37:00.890891+00:00"
 }
