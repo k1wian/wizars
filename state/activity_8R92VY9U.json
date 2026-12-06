@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 566,
+    "donations": 600,
     "donationsReceived": 653,
     "trophies": 673,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T05:58:26.780195+00:00"
+   "last_change": "2026-12-06T11:24:48.378447+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 362,
-    "donationsReceived": 1453,
+    "donationsReceived": 1485,
     "trophies": 349,
-    "builderBaseTrophies": 3563,
+    "builderBaseTrophies": 3605,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T16:18:52.034314+00:00"
+   "last_change": "2026-12-06T11:24:48.378447+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1099,13 +1099,13 @@
    "name": "timka☆♤",
    "values": {
     "donations": 62,
-    "donationsReceived": 324,
+    "donationsReceived": 326,
     "trophies": 0,
     "builderBaseTrophies": 2879,
     "expLevel": 205
    },
    "first_seen": "2026-12-03T14:00:54.036625+00:00",
-   "last_change": "2026-12-06T10:27:47.485620+00:00"
+   "last_change": "2026-12-06T11:24:48.378447+00:00"
   },
   "#R9GCQVU00": {
    "name": "GANNIK_1",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T10:52:48.269590+00:00"
+ "updated": "2026-12-06T11:24:48.530711+00:00"
 }
