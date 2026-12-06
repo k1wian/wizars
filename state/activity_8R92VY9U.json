@@ -128,12 +128,12 @@
    "values": {
     "donations": 550,
     "donationsReceived": 220,
-    "trophies": 112,
+    "trophies": 125,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T12:39:31.488929+00:00"
+   "last_change": "2026-12-06T12:43:43.430977+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -313,11 +313,11 @@
     "donations": 871,
     "donationsReceived": 926,
     "trophies": 0,
-    "builderBaseTrophies": 3379,
+    "builderBaseTrophies": 3344,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T12:41:37.198273+00:00"
+   "last_change": "2026-12-06T12:43:43.430977+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T12:41:37.382467+00:00"
+ "updated": "2026-12-06T12:43:43.604822+00:00"
 }
