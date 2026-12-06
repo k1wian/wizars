@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 410,
-    "donationsReceived": 357,
+    "donationsReceived": 405,
     "trophies": 430,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T11:33:09.008929+00:00"
+   "last_change": "2026-12-06T16:54:09.214712+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 924,
+    "donations": 972,
     "donationsReceived": 926,
     "trophies": 0,
     "builderBaseTrophies": 3385,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T13:36:42.318240+00:00"
+   "last_change": "2026-12-06T16:54:09.214712+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T13:36:42.318240+00:00"
   }
  },
- "updated": "2026-12-06T16:52:03.471255+00:00"
+ "updated": "2026-12-06T16:54:09.398459+00:00"
 }
