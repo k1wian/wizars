@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 1903,
+    "donations": 1933,
     "donationsReceived": 133,
     "trophies": 756,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T13:36:42.318240+00:00"
+   "last_change": "2026-12-06T16:43:40.061593+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 60,
-    "donationsReceived": 365,
+    "donationsReceived": 423,
     "trophies": 526,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T16:07:10.616262+00:00"
+   "last_change": "2026-12-06T16:43:40.061593+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 736,
+    "donations": 852,
     "donationsReceived": 118,
     "trophies": 577,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T12:20:39.659084+00:00"
+   "last_change": "2026-12-06T16:43:40.061593+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -1086,15 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 118,
-    "donationsReceived": 30,
+    "donations": 6,
+    "donationsReceived": 94,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
-   "first_seen": "2026-12-06T10:34:02.968122+00:00",
-   "last_change": "2026-12-06T13:40:50.580494+00:00",
-   "left_at": "2026-12-06T16:07:10.616262+00:00"
+   "first_seen": "2026-12-06T16:43:40.061593+00:00",
+   "last_change": "2026-12-06T16:43:40.061593+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1121,5 +1120,5 @@
    "last_change": "2026-12-06T13:36:42.318240+00:00"
   }
  },
- "updated": "2026-12-06T16:07:10.795687+00:00"
+ "updated": "2026-12-06T16:43:40.234035+00:00"
 }
