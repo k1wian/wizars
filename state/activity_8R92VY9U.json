@@ -116,12 +116,12 @@
    "values": {
     "donations": 3,
     "donationsReceived": 225,
-    "trophies": 366,
+    "trophies": 476,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T01:48:55.849105+00:00"
+   "last_change": "2026-12-06T10:27:47.485620+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -152,24 +152,24 @@
    "values": {
     "donations": 192,
     "donationsReceived": 329,
-    "trophies": 97,
+    "trophies": 123,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T20:22:32.629306+00:00"
+   "last_change": "2026-12-06T10:27:47.485620+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
    "values": {
-    "donations": 418,
+    "donations": 466,
     "donationsReceived": 0,
     "trophies": 537,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T16:25:06.290661+00:00"
+   "last_change": "2026-12-06T10:27:47.485620+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -1099,13 +1099,13 @@
    "name": "timka☆♤",
    "values": {
     "donations": 62,
-    "donationsReceived": 276,
+    "donationsReceived": 324,
     "trophies": 0,
     "builderBaseTrophies": 2879,
     "expLevel": 205
    },
    "first_seen": "2026-12-03T14:00:54.036625+00:00",
-   "last_change": "2026-12-05T10:51:11.543660+00:00"
+   "last_change": "2026-12-06T10:27:47.485620+00:00"
   },
   "#R9GCQVU00": {
    "name": "GANNIK_1",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T09:51:20.670949+00:00"
+ "updated": "2026-12-06T10:27:47.641676+00:00"
 }
