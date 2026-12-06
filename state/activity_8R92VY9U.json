@@ -225,12 +225,12 @@
    "values": {
     "donations": 4,
     "donationsReceived": 454,
-    "trophies": 297,
+    "trophies": 317,
     "builderBaseTrophies": 3413,
     "expLevel": 178
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T08:28:17.502624+00:00"
+   "last_change": "2026-12-06T10:50:43.162419+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T10:48:38.172884+00:00"
+ "updated": "2026-12-06T10:50:43.307330+00:00"
 }
