@@ -313,11 +313,11 @@
     "donations": 818,
     "donationsReceived": 926,
     "trophies": 0,
-    "builderBaseTrophies": 3364,
+    "builderBaseTrophies": 3332,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T12:20:39.659084+00:00"
+   "last_change": "2026-12-06T12:24:51.300588+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T12:22:45.623878+00:00"
+ "updated": "2026-12-06T12:24:51.462238+00:00"
 }
