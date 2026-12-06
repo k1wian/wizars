@@ -2806,7 +2806,7 @@
   "kind": "cwl",
   "opponent": "PUTRAGIZ II",
   "end": "20261206T154738.000Z",
-  "state": "inWar",
+  "state": "warEnded",
   "attacks_per_member": 1,
   "members": {
    "#828Y2YJYJ": {
