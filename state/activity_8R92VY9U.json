@@ -288,11 +288,11 @@
     "donations": 145,
     "donationsReceived": 219,
     "trophies": 565,
-    "builderBaseTrophies": 2242,
+    "builderBaseTrophies": 2259,
     "expLevel": 144
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T05:58:26.780195+00:00"
+   "last_change": "2026-12-06T06:00:31.804850+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T21:17:57.939916+00:00"
   }
  },
- "updated": "2026-12-06T05:58:26.945917+00:00"
+ "updated": "2026-12-06T06:00:31.979675+00:00"
 }
