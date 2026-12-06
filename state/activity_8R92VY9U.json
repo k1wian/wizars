@@ -115,25 +115,25 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 3,
-    "donationsReceived": 277,
+    "donationsReceived": 359,
     "trophies": 501,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T12:33:14.498870+00:00"
+   "last_change": "2026-12-06T12:35:20.240521+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
-    "donations": 468,
-    "donationsReceived": 167,
+    "donations": 550,
+    "donationsReceived": 220,
     "trophies": 97,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T12:33:14.498870+00:00"
+   "last_change": "2026-12-06T12:35:20.240521+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 818,
+    "donations": 871,
     "donationsReceived": 926,
     "trophies": 0,
-    "builderBaseTrophies": 3321,
+    "builderBaseTrophies": 3307,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T12:29:02.859688+00:00"
+   "last_change": "2026-12-06T12:35:20.240521+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T12:33:14.686652+00:00"
+ "updated": "2026-12-06T12:35:20.437900+00:00"
 }
