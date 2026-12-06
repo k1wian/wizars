@@ -613,12 +613,12 @@
    "values": {
     "donations": 45,
     "donationsReceived": 53,
-    "trophies": 110,
+    "trophies": 137,
     "builderBaseTrophies": 3944,
     "expLevel": 194
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-12-05T02:01:45.515255+00:00"
+   "last_change": "2026-12-06T06:06:47.252719+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T21:17:57.939916+00:00"
   }
  },
- "updated": "2026-12-06T06:04:42.152997+00:00"
+ "updated": "2026-12-06T06:06:47.396203+00:00"
 }
