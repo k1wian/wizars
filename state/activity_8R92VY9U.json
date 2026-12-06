@@ -116,12 +116,12 @@
    "values": {
     "donations": 3,
     "donationsReceived": 225,
-    "trophies": 476,
+    "trophies": 489,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T10:27:47.485620+00:00"
+   "last_change": "2026-12-06T10:29:52.548487+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -162,14 +162,14 @@
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
    "values": {
-    "donations": 466,
+    "donations": 487,
     "donationsReceived": 0,
     "trophies": 537,
     "builderBaseTrophies": 3553,
     "expLevel": 210
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T10:27:47.485620+00:00"
+   "last_change": "2026-12-06T10:29:52.548487+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -1087,13 +1087,13 @@
    "name": "Frost",
    "values": {
     "donations": 271,
-    "donationsReceived": 121,
+    "donationsReceived": 142,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-06T08:38:50.311210+00:00"
+   "last_change": "2026-12-06T10:29:52.548487+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T10:27:47.641676+00:00"
+ "updated": "2026-12-06T10:29:52.740502+00:00"
 }
