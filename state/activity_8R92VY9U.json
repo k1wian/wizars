@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 3,
-    "donationsReceived": 359,
+    "donationsReceived": 365,
     "trophies": 501,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T12:35:20.240521+00:00"
+   "last_change": "2026-12-06T13:40:50.580494+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 392,
-    "donationsReceived": 1660,
+    "donationsReceived": 1661,
     "trophies": 349,
     "builderBaseTrophies": 3605,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T13:36:42.318240+00:00"
+   "last_change": "2026-12-06T13:40:50.580494+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 111,
+    "donations": 118,
     "donationsReceived": 30,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-06T10:34:02.968122+00:00",
-   "last_change": "2026-12-06T13:36:42.318240+00:00"
+   "last_change": "2026-12-06T13:40:50.580494+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T13:36:42.318240+00:00"
   }
  },
- "updated": "2026-12-06T13:38:46.511718+00:00"
+ "updated": "2026-12-06T13:40:50.696340+00:00"
 }
