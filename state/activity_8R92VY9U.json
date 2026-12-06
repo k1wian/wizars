@@ -30,12 +30,12 @@
    "values": {
     "donations": 566,
     "donationsReceived": 653,
-    "trophies": 663,
+    "trophies": 673,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T01:48:55.849105+00:00"
+   "last_change": "2026-12-06T05:58:26.780195+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -288,11 +288,11 @@
     "donations": 145,
     "donationsReceived": 219,
     "trophies": 565,
-    "builderBaseTrophies": 2256,
-    "expLevel": 143
+    "builderBaseTrophies": 2242,
+    "expLevel": 144
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T19:28:00.250420+00:00"
+   "last_change": "2026-12-06T05:58:26.780195+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T21:17:57.939916+00:00"
   }
  },
- "updated": "2026-12-06T05:23:53.636565+00:00"
+ "updated": "2026-12-06T05:58:26.945917+00:00"
 }
