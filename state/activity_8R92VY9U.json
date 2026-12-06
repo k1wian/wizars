@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 1933,
+    "donations": 1966,
     "donationsReceived": 133,
     "trophies": 756,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T16:43:40.061593+00:00"
+   "last_change": "2026-12-06T16:56:14.936350+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 410,
-    "donationsReceived": 405,
+    "donationsReceived": 438,
     "trophies": 430,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T16:54:09.214712+00:00"
+   "last_change": "2026-12-06T16:56:14.936350+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T13:36:42.318240+00:00"
   }
  },
- "updated": "2026-12-06T16:54:09.398459+00:00"
+ "updated": "2026-12-06T16:56:15.125561+00:00"
 }
