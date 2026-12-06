@@ -116,24 +116,24 @@
    "values": {
     "donations": 3,
     "donationsReceived": 277,
-    "trophies": 489,
+    "trophies": 501,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T12:26:57.213546+00:00"
+   "last_change": "2026-12-06T12:33:14.498870+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
    "values": {
     "donations": 468,
     "donationsReceived": 167,
-    "trophies": 57,
+    "trophies": 97,
     "builderBaseTrophies": 3478,
     "expLevel": 206
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T12:26:57.213546+00:00"
+   "last_change": "2026-12-06T12:33:14.498870+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T12:31:09.081403+00:00"
+ "updated": "2026-12-06T12:33:14.686652+00:00"
 }
