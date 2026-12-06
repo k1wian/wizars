@@ -114,14 +114,14 @@
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
    "values": {
-    "donations": 3,
+    "donations": 60,
     "donationsReceived": 365,
     "trophies": 526,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T13:44:58.671348+00:00"
+   "last_change": "2026-12-06T16:07:10.616262+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -842,13 +842,13 @@
    "name": "Doshi",
    "values": {
     "donations": 294,
-    "donationsReceived": 401,
+    "donationsReceived": 458,
     "trophies": 113,
     "builderBaseTrophies": 4250,
     "expLevel": 191
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-06T04:58:37.560512+00:00"
+   "last_change": "2026-12-06T16:07:10.616262+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1093,7 +1093,8 @@
     "expLevel": 245
    },
    "first_seen": "2026-12-06T10:34:02.968122+00:00",
-   "last_change": "2026-12-06T13:40:50.580494+00:00"
+   "last_change": "2026-12-06T13:40:50.580494+00:00",
+   "left_at": "2026-12-06T16:07:10.616262+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1120,5 +1121,5 @@
    "last_change": "2026-12-06T13:36:42.318240+00:00"
   }
  },
- "updated": "2026-12-06T16:05:05.287589+00:00"
+ "updated": "2026-12-06T16:07:10.795687+00:00"
 }
