@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 733,
+    "donations": 736,
     "donationsReceived": 118,
     "trophies": 577,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T23:13:26.906327+00:00"
+   "last_change": "2026-12-06T12:20:39.659084+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 4,
-    "donationsReceived": 454,
+    "donationsReceived": 512,
     "trophies": 317,
     "builderBaseTrophies": 3413,
     "expLevel": 178
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T10:50:43.162419+00:00"
+   "last_change": "2026-12-06T12:20:39.659084+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 730,
+    "donations": 818,
     "donationsReceived": 926,
     "trophies": 0,
-    "builderBaseTrophies": 3382,
+    "builderBaseTrophies": 3364,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T07:09:43.027494+00:00"
+   "last_change": "2026-12-06T12:20:39.659084+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -701,13 +701,13 @@
    "name": "rewero",
    "values": {
     "donations": 759,
-    "donationsReceived": 770,
+    "donationsReceived": 858,
     "trophies": 522,
     "builderBaseTrophies": 2783,
     "expLevel": 154
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-06T01:48:55.849105+00:00"
+   "last_change": "2026-12-06T12:20:39.659084+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 56,
+    "donations": 111,
     "donationsReceived": 0,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-06T10:34:02.968122+00:00",
-   "last_change": "2026-12-06T11:35:14.202171+00:00"
+   "last_change": "2026-12-06T12:20:39.659084+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T11:49:49.849519+00:00"
+ "updated": "2026-12-06T12:20:39.838368+00:00"
 }
