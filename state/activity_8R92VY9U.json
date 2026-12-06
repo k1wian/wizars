@@ -174,14 +174,14 @@
   "#QP8LPLL80": {
    "name": "Лорд",
    "values": {
-    "donations": 378,
+    "donations": 410,
     "donationsReceived": 357,
     "trophies": 430,
     "builderBaseTrophies": 3792,
     "expLevel": 190
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T08:28:17.502624+00:00"
+   "last_change": "2026-12-06T11:33:09.008929+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 362,
-    "donationsReceived": 1485,
+    "donationsReceived": 1517,
     "trophies": 349,
     "builderBaseTrophies": 3605,
     "expLevel": 183
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T11:24:48.378447+00:00"
+   "last_change": "2026-12-06T11:33:09.008929+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T11:31:04.120721+00:00"
+ "updated": "2026-12-06T11:33:09.163497+00:00"
 }
