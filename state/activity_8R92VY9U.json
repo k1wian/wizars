@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 61,
-    "donationsReceived": 687,
+    "donationsReceived": 737,
     "trophies": 59,
     "builderBaseTrophies": 3340,
     "expLevel": 173
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T20:43:24.814321+00:00"
+   "last_change": "2026-12-06T07:09:43.027494+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 680,
+    "donations": 730,
     "donationsReceived": 926,
     "trophies": 0,
     "builderBaseTrophies": 3382,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T00:14:18.896284+00:00"
+   "last_change": "2026-12-06T07:09:43.027494+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -638,12 +638,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 138,
+    "trophies": 200,
     "builderBaseTrophies": 2795,
     "expLevel": 138
    },
    "first_seen": "2026-11-15T16:51:17.847706+00:00",
-   "last_change": "2026-12-05T17:39:34.487652+00:00"
+   "last_change": "2026-12-06T07:09:43.027494+00:00"
   },
   "#YGLJCCYR9": {
    "name": "Di_MaS_malou_",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T21:17:57.939916+00:00"
   }
  },
- "updated": "2026-12-06T06:23:28.479102+00:00"
+ "updated": "2026-12-06T07:09:43.150990+00:00"
 }
