@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 535,
+    "donations": 566,
     "donationsReceived": 653,
     "trophies": 663,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T00:14:18.896284+00:00"
+   "last_change": "2026-12-06T01:48:55.849105+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -55,12 +55,12 @@
    "values": {
     "donations": 1828,
     "donationsReceived": 133,
-    "trophies": 746,
+    "trophies": 756,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-05T16:18:52.034314+00:00"
+   "last_change": "2026-12-06T01:48:55.849105+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 3,
-    "donationsReceived": 194,
+    "donationsReceived": 225,
     "trophies": 366,
     "builderBaseTrophies": 3562,
     "expLevel": 216
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-06T00:14:18.896284+00:00"
+   "last_change": "2026-12-06T01:48:55.849105+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -702,12 +702,12 @@
    "values": {
     "donations": 759,
     "donationsReceived": 770,
-    "trophies": 511,
+    "trophies": 522,
     "builderBaseTrophies": 2783,
     "expLevel": 154
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-04T11:28:51.883842+00:00"
+   "last_change": "2026-12-06T01:48:55.849105+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-05T21:17:57.939916+00:00"
   }
  },
- "updated": "2026-12-06T00:39:23.257723+00:00"
+ "updated": "2026-12-06T01:48:55.960058+00:00"
 }
