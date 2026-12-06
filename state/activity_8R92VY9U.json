@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 256,
+    "donations": 271,
     "donationsReceived": 121,
     "trophies": 601,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-05T08:47:26.690630+00:00",
-   "last_change": "2026-12-06T00:14:18.896284+00:00"
+   "last_change": "2026-12-06T08:38:50.311210+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1111,14 +1111,14 @@
    "name": "GANNIK_1",
    "values": {
     "donations": 0,
-    "donationsReceived": 50,
+    "donationsReceived": 65,
     "trophies": 0,
     "builderBaseTrophies": 0,
     "expLevel": 13
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-06T08:28:17.502624+00:00"
+   "last_change": "2026-12-06T08:38:50.311210+00:00"
   }
  },
- "updated": "2026-12-06T08:36:45.414713+00:00"
+ "updated": "2026-12-06T08:38:50.475751+00:00"
 }
