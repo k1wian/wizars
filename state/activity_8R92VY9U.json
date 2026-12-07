@@ -286,13 +286,13 @@
    "name": "чвв",
    "values": {
     "donations": 145,
-    "donationsReceived": 219,
+    "donationsReceived": 272,
     "trophies": 573,
     "builderBaseTrophies": 2288,
     "expLevel": 144
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-07T04:27:23.327159+00:00"
+   "last_change": "2026-12-07T04:42:03.343345+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 972,
+    "donations": 1025,
     "donationsReceived": 1009,
     "trophies": 0,
     "builderBaseTrophies": 3385,
     "expLevel": 220
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T16:58:20.651461+00:00"
+   "last_change": "2026-12-07T04:42:03.343345+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1121,5 +1121,5 @@
    "last_change": "2026-12-06T23:07:18.228567+00:00"
   }
  },
- "updated": "2026-12-07T04:39:57.422996+00:00"
+ "updated": "2026-12-07T04:42:03.594975+00:00"
 }
