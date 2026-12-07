@@ -30,12 +30,12 @@
    "values": {
     "donations": 600,
     "donationsReceived": 742,
-    "trophies": 673,
+    "trophies": 682,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T23:07:18.228567+00:00"
+   "last_change": "2026-12-07T04:27:23.327159+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -140,12 +140,12 @@
    "values": {
     "donations": 937,
     "donationsReceived": 236,
-    "trophies": 594,
+    "trophies": 611,
     "builderBaseTrophies": 3401,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T23:07:18.228567+00:00"
+   "last_change": "2026-12-07T04:27:23.327159+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -288,11 +288,11 @@
     "donations": 145,
     "donationsReceived": 219,
     "trophies": 573,
-    "builderBaseTrophies": 2259,
+    "builderBaseTrophies": 2288,
     "expLevel": 144
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T23:07:18.228567+00:00"
+   "last_change": "2026-12-07T04:27:23.327159+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -386,12 +386,12 @@
    "values": {
     "donations": 98,
     "donationsReceived": 332,
-    "trophies": 492,
+    "trophies": 509,
     "builderBaseTrophies": 3018,
     "expLevel": 176
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-06T23:07:18.228567+00:00"
+   "last_change": "2026-12-07T04:27:23.327159+00:00"
   },
   "#GQGUQJYJ2": {
    "name": "Pt.Sof…ck",
@@ -844,11 +844,11 @@
     "donations": 295,
     "donationsReceived": 458,
     "trophies": 142,
-    "builderBaseTrophies": 4250,
+    "builderBaseTrophies": 4286,
     "expLevel": 191
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-06T23:07:18.228567+00:00"
+   "last_change": "2026-12-07T04:27:23.327159+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1121,5 +1121,5 @@
    "last_change": "2026-12-06T23:07:18.228567+00:00"
   }
  },
- "updated": "2026-12-06T23:32:36.212328+00:00"
+ "updated": "2026-12-07T04:27:23.540345+00:00"
 }
