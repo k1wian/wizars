@@ -151,13 +151,13 @@
    "name": "пидос-барабос",
    "values": {
     "donations": 246,
-    "donationsReceived": 629,
+    "donationsReceived": 659,
     "trophies": 0,
     "builderBaseTrophies": 4409,
     "expLevel": 222
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-07T16:16:47.501064+00:00"
+   "last_change": "2026-12-07T16:27:24.613355+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -1086,14 +1086,14 @@
   "#8LV22Y2RJ": {
    "name": "Frost",
    "values": {
-    "donations": 0,
+    "donations": 30,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3989,
     "expLevel": 245
    },
    "first_seen": "2026-12-07T16:03:48.075433+00:00",
-   "last_change": "2026-12-07T16:03:48.075433+00:00"
+   "last_change": "2026-12-07T16:27:24.613355+00:00"
   },
   "#YUG8GCLGP": {
    "name": "timka☆♤",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-07T16:03:48.075433+00:00"
   }
  },
- "updated": "2026-12-07T16:25:17.340953+00:00"
+ "updated": "2026-12-07T16:27:24.843979+00:00"
 }
