@@ -263,12 +263,12 @@
    "values": {
     "donations": 155,
     "donationsReceived": 118,
-    "trophies": 0,
+    "trophies": 11,
     "builderBaseTrophies": 2951,
     "expLevel": 200
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-07T16:03:48.075433+00:00"
+   "last_change": "2026-12-08T05:41:10.300718+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
@@ -1120,5 +1120,5 @@
    "last_change": "2026-12-08T05:19:57.829589+00:00"
   }
  },
- "updated": "2026-12-08T05:39:04.387162+00:00"
+ "updated": "2026-12-08T05:41:10.525086+00:00"
 }
