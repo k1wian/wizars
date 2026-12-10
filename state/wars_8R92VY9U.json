@@ -3283,7 +3283,7 @@
   "kind": "cwl",
   "opponent": "Chit Oo Ko Ko M",
   "end": "20261209T163407.000Z",
-  "state": "inWar",
+  "state": "warEnded",
   "attacks_per_member": 1,
   "members": {
    "#828Y2YJYJ": {
@@ -3435,6 +3435,165 @@
     "name": "$DiMoN$",
     "used": 1,
     "stars": 3
+   }
+  }
+ },
+ "20261208T163413.000Z_#C9899CYJ": {
+  "kind": "cwl",
+  "opponent": "PANGASINAN WAR",
+  "end": "20261210T163410.000Z",
+  "state": "inWar",
+  "attacks_per_member": 1,
+  "members": {
+   "#828Y2YJYJ": {
+    "name": "B.O.T",
+    "used": 1,
+    "stars": 3
+   },
+   "#LCGURCCL": {
+    "name": "rewero",
+    "used": 1,
+    "stars": 3
+   },
+   "#QP8LPLL80": {
+    "name": "Лорд",
+    "used": 1,
+    "stars": 3
+   },
+   "#CVU8VG99": {
+    "name": "пидос-барабос",
+    "used": 1,
+    "stars": 3
+   },
+   "#2CY9LV9CQ": {
+    "name": "Antony",
+    "used": 1,
+    "stars": 3
+   },
+   "#9R88GUV9Q": {
+    "name": "KILLER F",
+    "used": 1,
+    "stars": 3
+   },
+   "#QUPVR0CU2": {
+    "name": "чвв",
+    "used": 1,
+    "stars": 3
+   },
+   "#8YJL0V2U8": {
+    "name": "***Люцифер***",
+    "used": 1,
+    "stars": 3
+   },
+   "#GLYP9PJJ9": {
+    "name": "GAS",
+    "used": 1,
+    "stars": 2
+   },
+   "#LP2Q080P0": {
+    "name": "H A N I B A L",
+    "used": 1,
+    "stars": 3
+   },
+   "#GQP0CLC82": {
+    "name": "Sənan",
+    "used": 1,
+    "stars": 2
+   },
+   "#Y829CLVP9": {
+    "name": "♡《ALTOXA 》♡",
+    "used": 1,
+    "stars": 3
+   },
+   "#8LV22Y2RJ": {
+    "name": "Frost",
+    "used": 1,
+    "stars": 3
+   },
+   "#9VC8PYRLJ": {
+    "name": "GANNIK",
+    "used": 1,
+    "stars": 3
+   },
+   "#LLUUPVJQ9": {
+    "name": "Ukrop",
+    "used": 1,
+    "stars": 3
+   },
+   "#YC9CG9C9G": {
+    "name": "k1wian",
+    "used": 0,
+    "stars": 0
+   },
+   "#P8RGV2JVY": {
+    "name": "Rocks D.Xebec",
+    "used": 1,
+    "stars": 3
+   },
+   "#YYVYCLLG9": {
+    "name": "ЧaPoДeЙ",
+    "used": 1,
+    "stars": 3
+   },
+   "#QQLGR0C9G": {
+    "name": "KNYAZ",
+    "used": 0,
+    "stars": 0
+   },
+   "#2G8R2UJGQ": {
+    "name": "DiMoN 2",
+    "used": 1,
+    "stars": 2
+   },
+   "#8VVPJLCJG": {
+    "name": "КОЗАЧОК UA",
+    "used": 1,
+    "stars": 3
+   },
+   "#QJ8LY2GYP": {
+    "name": "❤️xXVLADXx❤️",
+    "used": 1,
+    "stars": 3
+   },
+   "#G8RC08CGG": {
+    "name": "Lancelot",
+    "used": 1,
+    "stars": 3
+   },
+   "#29JGGU8J2": {
+    "name": "DiMoN",
+    "used": 1,
+    "stars": 2
+   },
+   "#9PR09PCV": {
+    "name": "шах",
+    "used": 1,
+    "stars": 3
+   },
+   "#QGUJJGJGG": {
+    "name": "Doshi",
+    "used": 1,
+    "stars": 3
+   },
+   "#YLLGJYQ9V": {
+    "name": "drakoslik",
+    "used": 1,
+    "stars": 3
+   },
+   "#Y929RQ0L2": {
+    "name": "Димаш",
+    "used": 1,
+    "stars": 3
+   },
+   "#GC0UJR2GP": {
+    "name": "DeMoN",
+    "used": 1,
+    "stars": 3
+   },
+   "#2LYVVJGJR": {
+    "name": "$DiMoN$",
+    "used": 1,
+    "stars": 2
    }
   }
  }
