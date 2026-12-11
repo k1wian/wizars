@@ -139,13 +139,13 @@
    "name": "GANNIK",
    "values": {
     "donations": 1738,
-    "donationsReceived": 236,
+    "donationsReceived": 324,
     "trophies": 534,
     "builderBaseTrophies": 3378,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-10T23:21:23.900972+00:00"
+   "last_change": "2026-12-11T12:24:15.790187+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -1148,15 +1148,15 @@
   "#YJVUCCV00": {
    "name": "Smile",
    "values": {
-    "donations": 260,
+    "donations": 348,
     "donationsReceived": 114,
     "trophies": 885,
     "builderBaseTrophies": 3290,
     "expLevel": 232
    },
    "first_seen": "2026-12-09T16:09:59.224541+00:00",
-   "last_change": "2026-12-11T12:13:53.046943+00:00"
+   "last_change": "2026-12-11T12:24:15.790187+00:00"
   }
  },
- "updated": "2026-12-11T12:22:12.753104+00:00"
+ "updated": "2026-12-11T12:24:15.949370+00:00"
 }
