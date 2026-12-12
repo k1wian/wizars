@@ -29,13 +29,13 @@
    "name": "B.O.T",
    "values": {
     "donations": 1357,
-    "donationsReceived": 920,
+    "donationsReceived": 921,
     "trophies": 477,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-12T22:37:29.805941+00:00"
+   "last_change": "2026-12-12T22:45:48.557421+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -1111,14 +1111,14 @@
   "#R9GCQVU00": {
    "name": "GANNIK_1",
    "values": {
-    "donations": 20,
+    "donations": 21,
     "donationsReceived": 390,
     "trophies": 0,
     "builderBaseTrophies": 901,
     "expLevel": 29
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-12T22:37:29.805941+00:00"
+   "last_change": "2026-12-12T22:45:48.557421+00:00"
   },
   "#GQYPGV9U": {
    "name": "Necromancer",
@@ -1158,5 +1158,5 @@
    "last_change": "2026-12-12T22:37:29.805941+00:00"
   }
  },
- "updated": "2026-12-12T22:43:45.895656+00:00"
+ "updated": "2026-12-12T22:45:48.745652+00:00"
 }
