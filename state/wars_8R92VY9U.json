@@ -3596,5 +3596,164 @@
     "stars": 2
    }
   }
+ },
+ "20261210T192705.000Z_#2CRP8PCGP": {
+  "kind": "war",
+  "opponent": "UNDEAD-KILLER",
+  "end": "20261212T191753.000Z",
+  "state": "inWar",
+  "attacks_per_member": 2,
+  "members": {
+   "#828Y2YJYJ": {
+    "name": "B.O.T",
+    "used": 1,
+    "stars": 2
+   },
+   "#LCGURCCL": {
+    "name": "rewero",
+    "used": 2,
+    "stars": 4
+   },
+   "#QP8LPLL80": {
+    "name": "Лорд",
+    "used": 0,
+    "stars": 0
+   },
+   "#CVU8VG99": {
+    "name": "пидос-барабос",
+    "used": 1,
+    "stars": 2
+   },
+   "#2CY9LV9CQ": {
+    "name": "Antony",
+    "used": 0,
+    "stars": 0
+   },
+   "#QUPVR0CU2": {
+    "name": "чвв",
+    "used": 0,
+    "stars": 0
+   },
+   "#8YJL0V2U8": {
+    "name": "***Люцифер***",
+    "used": 2,
+    "stars": 6
+   },
+   "#GLYP9PJJ9": {
+    "name": "GAS",
+    "used": 1,
+    "stars": 2
+   },
+   "#LP2Q080P0": {
+    "name": "H A N I B A L",
+    "used": 0,
+    "stars": 0
+   },
+   "#Y829CLVP9": {
+    "name": "♡《ALTOXA 》♡",
+    "used": 1,
+    "stars": 3
+   },
+   "#9VC8PYRLJ": {
+    "name": "GANNIK",
+    "used": 1,
+    "stars": 3
+   },
+   "#GJLUCQ2CC": {
+    "name": "mikki",
+    "used": 2,
+    "stars": 4
+   },
+   "#LLUUPVJQ9": {
+    "name": "Ukrop",
+    "used": 1,
+    "stars": 3
+   },
+   "#YC9CG9C9G": {
+    "name": "k1wian",
+    "used": 0,
+    "stars": 0
+   },
+   "#P8RGV2JVY": {
+    "name": "Rocks D.Xebec",
+    "used": 0,
+    "stars": 0
+   },
+   "#YYVYCLLG9": {
+    "name": "ЧaPoДeЙ",
+    "used": 0,
+    "stars": 0
+   },
+   "#QQLGR0C9G": {
+    "name": "KNYAZ",
+    "used": 0,
+    "stars": 0
+   },
+   "#2G8R2UJGQ": {
+    "name": "DiMoN 2",
+    "used": 0,
+    "stars": 0
+   },
+   "#8VVPJLCJG": {
+    "name": "КОЗАЧОК UA",
+    "used": 2,
+    "stars": 6
+   },
+   "#YUG8GCLGP": {
+    "name": "timka☆♤",
+    "used": 0,
+    "stars": 0
+   },
+   "#G8RC08CGG": {
+    "name": "Lancelot",
+    "used": 0,
+    "stars": 0
+   },
+   "#29JGGU8J2": {
+    "name": "DiMoN",
+    "used": 0,
+    "stars": 0
+   },
+   "#9PR09PCV": {
+    "name": "шах",
+    "used": 1,
+    "stars": 2
+   },
+   "#QGUJJGJGG": {
+    "name": "Doshi",
+    "used": 1,
+    "stars": 1
+   },
+   "#YLLGJYQ9V": {
+    "name": "drakoslik",
+    "used": 0,
+    "stars": 0
+   },
+   "#YJVUCCV00": {
+    "name": "Smile",
+    "used": 1,
+    "stars": 3
+   },
+   "#Y929RQ0L2": {
+    "name": "Димаш",
+    "used": 2,
+    "stars": 6
+   },
+   "#GC0UJR2GP": {
+    "name": "DeMoN",
+    "used": 0,
+    "stars": 0
+   },
+   "#9QL9G9Y9V": {
+    "name": "R1SE",
+    "used": 1,
+    "stars": 3
+   },
+   "#2LYVVJGJR": {
+    "name": "$DiMoN$",
+    "used": 0,
+    "stars": 0
+   }
+  }
  }
 }
