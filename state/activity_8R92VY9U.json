@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 3276,
+    "donations": 3331,
     "donationsReceived": 852,
     "trophies": 633,
     "builderBaseTrophies": 3393,
     "expLevel": 237
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-13T09:55:53.115569+00:00"
+   "last_change": "2026-12-13T10:10:26.235647+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 608,
-    "donationsReceived": 3009,
+    "donationsReceived": 3064,
     "trophies": 288,
     "builderBaseTrophies": 3641,
     "expLevel": 184
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-12T22:37:29.805941+00:00"
+   "last_change": "2026-12-13T10:10:26.235647+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1158,5 +1158,5 @@
    "last_change": "2026-12-13T09:55:53.115569+00:00"
   }
  },
- "updated": "2026-12-13T10:08:23.140767+00:00"
+ "updated": "2026-12-13T10:10:26.421151+00:00"
 }
