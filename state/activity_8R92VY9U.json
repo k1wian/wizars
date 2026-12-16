@@ -174,14 +174,14 @@
   "#QP8LPLL80": {
    "name": "Лорд",
    "values": {
-    "donations": 765,
+    "donations": 848,
     "donationsReceived": 1339,
     "trophies": 204,
     "builderBaseTrophies": 3792,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T06:45:30.904414+00:00"
+   "last_change": "2026-12-16T06:49:45.164424+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1162,14 +1162,14 @@
    "name": "MAHGSTAU",
    "values": {
     "donations": 83,
-    "donationsReceived": 163,
+    "donationsReceived": 246,
     "trophies": 112,
     "builderBaseTrophies": 2994,
     "expLevel": 171
    },
    "first_seen": "2026-12-15T13:26:28.169766+00:00",
-   "last_change": "2026-12-16T06:45:30.904414+00:00"
+   "last_change": "2026-12-16T06:49:45.164424+00:00"
   }
  },
- "updated": "2026-12-16T06:47:42.175068+00:00"
+ "updated": "2026-12-16T06:49:45.343939+00:00"
 }
