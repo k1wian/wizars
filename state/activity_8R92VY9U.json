@@ -16,14 +16,14 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 2160,
+    "donations": 2191,
     "donationsReceived": 350,
     "trophies": 0,
     "builderBaseTrophies": 4426,
     "expLevel": 251
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-16T17:57:05.137613+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 666,
-    "donationsReceived": 3885,
+    "donationsReceived": 3901,
     "trophies": 254,
     "builderBaseTrophies": 3582,
     "expLevel": 184
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-16T17:57:05.137613+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 346,
-    "donationsReceived": 2404,
+    "donationsReceived": 2407,
     "trophies": 0,
     "builderBaseTrophies": 3379,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-16T17:57:05.137613+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 1588,
-    "donationsReceived": 2057,
+    "donationsReceived": 2069,
     "trophies": 0,
     "builderBaseTrophies": 3614,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-16T17:57:05.137613+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-16T17:55:01.973454+00:00"
+ "updated": "2026-12-16T17:57:05.350456+00:00"
 }
