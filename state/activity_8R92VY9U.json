@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 103,
-    "donationsReceived": 1955,
+    "donationsReceived": 1995,
     "trophies": 40,
     "builderBaseTrophies": 3500,
     "expLevel": 180
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T23:52:21.456350+00:00"
+   "last_change": "2026-12-17T17:53:54.121728+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -700,14 +700,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 1958,
+    "donations": 1998,
     "donationsReceived": 1147,
     "trophies": 68,
     "builderBaseTrophies": 2809,
     "expLevel": 156
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-17T17:47:41.571895+00:00"
+   "last_change": "2026-12-17T17:53:54.121728+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-17T17:51:50.959781+00:00"
+ "updated": "2026-12-17T17:53:54.306602+00:00"
 }
