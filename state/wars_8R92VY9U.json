@@ -3919,7 +3919,7 @@
   "kind": "war",
   "opponent": "Россия",
   "end": "20261217T080509.000Z",
-  "state": "inWar",
+  "state": "warEnded",
   "attacks_per_member": 2,
   "members": {
    "#828Y2YJYJ": {

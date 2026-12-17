@@ -53,26 +53,26 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 3941,
+    "donations": 4082,
     "donationsReceived": 1001,
-    "trophies": 399,
+    "trophies": 439,
     "builderBaseTrophies": 3393,
     "expLevel": 238
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T23:52:21.456350+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
     "donations": 462,
     "donationsReceived": 0,
-    "trophies": 132,
+    "trophies": 145,
     "builderBaseTrophies": 3085,
     "expLevel": 176
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -138,26 +138,26 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 2203,
+    "donations": 2286,
     "donationsReceived": 354,
     "trophies": 0,
     "builderBaseTrophies": 3454,
     "expLevel": 193
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
-    "donations": 990,
-    "donationsReceived": 1726,
+    "donations": 1043,
+    "donationsReceived": 1809,
     "trophies": 86,
     "builderBaseTrophies": 4409,
     "expLevel": 223
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T23:52:21.456350+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 666,
-    "donationsReceived": 3901,
+    "donationsReceived": 3941,
     "trophies": 254,
     "builderBaseTrophies": 3582,
     "expLevel": 184
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:57:05.137613+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -274,25 +274,25 @@
    "name": "Sənan",
    "values": {
     "donations": 346,
-    "donationsReceived": 2407,
+    "donationsReceived": 2440,
     "trophies": 0,
     "builderBaseTrophies": 3379,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:57:05.137613+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
-    "donations": 346,
-    "donationsReceived": 604,
-    "trophies": 15,
+    "donations": 348,
+    "donationsReceived": 821,
+    "trophies": 400,
     "builderBaseTrophies": 2492,
     "expLevel": 147
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T05:13:55.569003+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -435,14 +435,14 @@
   "#QG0PCCPJ": {
    "name": "данил",
    "values": {
-    "donations": 513,
+    "donations": 604,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3298,
     "expLevel": 181
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#P8RGV2JVY": {
    "name": "Rocks D.Xebec",
@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 682,
+    "donations": 685,
     "donationsReceived": 631,
     "trophies": 18,
     "builderBaseTrophies": 4354,
     "expLevel": 192
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-16T17:50:46.423449+00:00"
+   "last_change": "2026-12-17T11:52:09.793437+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-17T05:40:51.208844+00:00"
+ "updated": "2026-12-17T11:52:09.927682+00:00"
 }
