@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 2286,
+    "donations": 2288,
     "donationsReceived": 354,
     "trophies": 0,
     "builderBaseTrophies": 3454,
     "expLevel": 193
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T11:52:09.793437+00:00"
+   "last_change": "2026-12-17T12:14:47.880923+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 666,
-    "donationsReceived": 3941,
+    "donationsReceived": 3943,
     "trophies": 266,
     "builderBaseTrophies": 3547,
     "expLevel": 184
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T12:04:34.644077+00:00"
+   "last_change": "2026-12-17T12:14:47.880923+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-17T12:12:45.363271+00:00"
+ "updated": "2026-12-17T12:14:48.036355+00:00"
 }
