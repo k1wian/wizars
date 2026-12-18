@@ -29,13 +29,13 @@
    "name": "B.O.T",
    "values": {
     "donations": 2119,
-    "donationsReceived": 1098,
+    "donationsReceived": 1183,
     "trophies": 442,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T21:54:06.344177+00:00"
+   "last_change": "2026-12-18T01:17:43.442396+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -67,24 +67,24 @@
    "values": {
     "donations": 462,
     "donationsReceived": 0,
-    "trophies": 216,
+    "trophies": 413,
     "builderBaseTrophies": 3085,
     "expLevel": 176
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T22:10:31.711808+00:00"
+   "last_change": "2026-12-18T01:17:43.442396+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
    "values": {
-    "donations": 223,
+    "donations": 271,
     "donationsReceived": 1137,
-    "trophies": 241,
+    "trophies": 281,
     "builderBaseTrophies": 3111,
     "expLevel": 199
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T05:13:55.569003+00:00"
+   "last_change": "2026-12-18T01:17:43.442396+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -116,12 +116,12 @@
    "values": {
     "donations": 547,
     "donationsReceived": 1098,
-    "trophies": 158,
+    "trophies": 171,
     "builderBaseTrophies": 3562,
     "expLevel": 217
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-17T21:54:06.344177+00:00"
+   "last_change": "2026-12-18T01:17:43.442396+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 346,
-    "donationsReceived": 2577,
+    "donationsReceived": 2580,
     "trophies": 0,
     "builderBaseTrophies": 3379,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T21:54:06.344177+00:00"
+   "last_change": "2026-12-18T01:17:43.442396+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -562,12 +562,12 @@
    "values": {
     "donations": 19,
     "donationsReceived": 378,
-    "trophies": 70,
+    "trophies": 80,
     "builderBaseTrophies": 2448,
     "expLevel": 146
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T17:47:41.571895+00:00"
+   "last_change": "2026-12-18T01:17:43.442396+00:00"
   },
   "#R28URLR": {
    "name": "Legenda 97",
@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 685,
+    "donations": 688,
     "donationsReceived": 631,
     "trophies": 18,
     "builderBaseTrophies": 4354,
     "expLevel": 192
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-17T11:52:09.793437+00:00"
+   "last_change": "2026-12-18T01:17:43.442396+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-17T22:20:47.904723+00:00"
+ "updated": "2026-12-18T01:17:43.654424+00:00"
 }
