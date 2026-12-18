@@ -139,13 +139,13 @@
    "name": "GANNIK",
    "values": {
     "donations": 2397,
-    "donationsReceived": 402,
+    "donationsReceived": 432,
     "trophies": 0,
     "builderBaseTrophies": 3410,
     "expLevel": 194
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-18T23:19:52.378250+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -273,14 +273,14 @@
   "#GQP0CLC82": {
    "name": "Sənan",
    "values": {
-    "donations": 346,
+    "donations": 376,
     "donationsReceived": 2580,
     "trophies": 0,
     "builderBaseTrophies": 3379,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T01:17:43.442396+00:00"
+   "last_change": "2026-12-18T23:19:52.378250+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-18T23:17:49.453315+00:00"
+ "updated": "2026-12-18T23:19:52.556474+00:00"
 }
