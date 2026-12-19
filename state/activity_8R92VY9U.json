@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 2120,
+    "donations": 2174,
     "donationsReceived": 1183,
     "trophies": 776,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T23:13:43.842826+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,26 +53,26 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 4464,
+    "donations": 4638,
     "donationsReceived": 1001,
     "trophies": 627,
     "builderBaseTrophies": 3393,
     "expLevel": 238
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
    "values": {
     "donations": 510,
     "donationsReceived": 0,
-    "trophies": 422,
+    "trophies": 432,
     "builderBaseTrophies": 3062,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -139,25 +139,25 @@
    "name": "GANNIK",
    "values": {
     "donations": 2397,
-    "donationsReceived": 432,
+    "donationsReceived": 465,
     "trophies": 0,
     "builderBaseTrophies": 3410,
     "expLevel": 194
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T23:19:52.378250+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
-    "donations": 1121,
-    "donationsReceived": 1892,
-    "trophies": 252,
+    "donations": 1122,
+    "donationsReceived": 1975,
+    "trophies": 292,
     "builderBaseTrophies": 4409,
     "expLevel": 223
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 757,
-    "donationsReceived": 4537,
+    "donationsReceived": 4552,
     "trophies": 451,
     "builderBaseTrophies": 3493,
     "expLevel": 185
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -274,25 +274,25 @@
    "name": "Sənan",
    "values": {
     "donations": 376,
-    "donationsReceived": 2610,
+    "donationsReceived": 2695,
     "trophies": 0,
     "builderBaseTrophies": 3379,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T01:59:04.965749+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
     "donations": 352,
-    "donationsReceived": 821,
+    "donationsReceived": 874,
     "trophies": 400,
     "builderBaseTrophies": 2492,
     "expLevel": 147
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T14:16:13.754465+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 1618,
-    "donationsReceived": 2207,
+    "donations": 1671,
+    "donationsReceived": 2220,
     "trophies": 0,
     "builderBaseTrophies": 3634,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T01:59:04.965749+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1115,10 +1115,10 @@
     "donationsReceived": 430,
     "trophies": 298,
     "builderBaseTrophies": 1260,
-    "expLevel": 37
+    "expLevel": 38
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-18T14:16:13.754465+00:00"
+   "last_change": "2026-12-19T07:44:54.143700+00:00"
   },
   "#GQYPGV9U": {
    "name": "Necromancer",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-19T02:25:45.434957+00:00"
+ "updated": "2026-12-19T07:44:54.271471+00:00"
 }
