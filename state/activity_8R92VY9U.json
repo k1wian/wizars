@@ -141,11 +141,11 @@
     "donations": 2467,
     "donationsReceived": 472,
     "trophies": 0,
-    "builderBaseTrophies": 3442,
+    "builderBaseTrophies": 3474,
     "expLevel": 194
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T18:13:38.040387+00:00"
+   "last_change": "2026-12-19T18:15:41.358452+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -703,11 +703,11 @@
     "donations": 2175,
     "donationsReceived": 1151,
     "trophies": 611,
-    "builderBaseTrophies": 2772,
+    "builderBaseTrophies": 2822,
     "expLevel": 157
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-19T18:11:34.356816+00:00"
+   "last_change": "2026-12-19T18:15:41.358452+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-19T18:13:38.255219+00:00"
+ "updated": "2026-12-19T18:15:41.531812+00:00"
 }
