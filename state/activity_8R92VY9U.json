@@ -176,24 +176,24 @@
    "values": {
     "donations": 894,
     "donationsReceived": 1571,
-    "trophies": 437,
+    "trophies": 454,
     "builderBaseTrophies": 3792,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-19T01:59:04.965749+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
-    "donations": 506,
+    "donations": 536,
     "donationsReceived": 297,
-    "trophies": 342,
+    "trophies": 360,
     "builderBaseTrophies": 3628,
     "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T19:10:57.321909+00:00"
+   "last_change": "2026-12-19T01:59:04.965749+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 376,
-    "donationsReceived": 2580,
+    "donationsReceived": 2610,
     "trophies": 0,
     "builderBaseTrophies": 3379,
     "expLevel": 175
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T23:19:52.378250+00:00"
+   "last_change": "2026-12-19T01:59:04.965749+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 1588,
-    "donationsReceived": 2169,
+    "donations": 1618,
+    "donationsReceived": 2207,
     "trophies": 0,
     "builderBaseTrophies": 3634,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T07:01:15.374924+00:00"
+   "last_change": "2026-12-19T01:59:04.965749+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -638,12 +638,12 @@
    "values": {
     "donations": 183,
     "donationsReceived": 0,
-    "trophies": 302,
+    "trophies": 319,
     "builderBaseTrophies": 2795,
     "expLevel": 139
    },
    "first_seen": "2026-11-15T16:51:17.847706+00:00",
-   "last_change": "2026-12-18T14:16:13.754465+00:00"
+   "last_change": "2026-12-19T01:59:04.965749+00:00"
   },
   "#YGLJCCYR9": {
    "name": "Di_MaS_malou_",
@@ -944,14 +944,14 @@
   "#QJ8LY2GYP": {
    "name": "❤️xXVLADXx❤️",
    "values": {
-    "donations": 112,
+    "donations": 120,
     "donationsReceived": 196,
     "trophies": 0,
     "builderBaseTrophies": 2942,
     "expLevel": 190
    },
    "first_seen": "2026-11-21T20:36:38.744493+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-19T01:59:04.965749+00:00"
   },
   "#QLLV2YQ8Y": {
    "name": "Юля",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-18T23:26:01.002453+00:00"
+ "updated": "2026-12-19T01:59:05.125234+00:00"
 }
