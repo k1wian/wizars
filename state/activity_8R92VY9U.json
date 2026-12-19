@@ -638,12 +638,12 @@
    "values": {
     "donations": 183,
     "donationsReceived": 0,
-    "trophies": 439,
+    "trophies": 479,
     "builderBaseTrophies": 2795,
     "expLevel": 140
    },
    "first_seen": "2026-11-15T16:51:17.847706+00:00",
-   "last_change": "2026-12-19T22:00:56.497827+00:00"
+   "last_change": "2026-12-19T22:02:59.765722+00:00"
   },
   "#YGLJCCYR9": {
    "name": "Di_MaS_malou_",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-19T22:00:56.804700+00:00"
+ "updated": "2026-12-19T22:02:59.937729+00:00"
 }
