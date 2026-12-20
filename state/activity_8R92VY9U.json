@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 2273,
+    "donations": 2359,
     "donationsReceived": 1302,
     "trophies": 784,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T21:36:12.697132+00:00"
+   "last_change": "2026-12-20T00:35:51.022969+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 936,
-    "donationsReceived": 1579,
+    "donationsReceived": 1665,
     "trophies": 454,
     "builderBaseTrophies": 3792,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T18:11:34.356816+00:00"
+   "last_change": "2026-12-20T00:35:51.022969+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -225,12 +225,12 @@
    "values": {
     "donations": 213,
     "donationsReceived": 2316,
-    "trophies": 173,
+    "trophies": 181,
     "builderBaseTrophies": 3436,
     "expLevel": 180
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T13:56:03.543598+00:00"
+   "last_change": "2026-12-20T00:35:51.022969+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -374,12 +374,12 @@
    "values": {
     "donations": 339,
     "donationsReceived": 0,
-    "trophies": 30,
+    "trophies": 43,
     "builderBaseTrophies": 1129,
     "expLevel": 170
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T18:11:34.356816+00:00"
+   "last_change": "2026-12-20T00:35:51.022969+00:00"
   },
   "#LG2LULGQJ": {
    "name": "Enot1k",
@@ -614,11 +614,11 @@
     "donations": 157,
     "donationsReceived": 387,
     "trophies": 0,
-    "builderBaseTrophies": 3899,
+    "builderBaseTrophies": 3975,
     "expLevel": 195
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-12-19T13:56:03.543598+00:00"
+   "last_change": "2026-12-20T00:35:51.022969+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-19T22:02:59.937729+00:00"
+ "updated": "2026-12-20T00:35:51.133926+00:00"
 }
