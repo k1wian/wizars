@@ -67,12 +67,12 @@
    "values": {
     "donations": 510,
     "donationsReceived": 0,
-    "trophies": 501,
+    "trophies": 510,
     "builderBaseTrophies": 3062,
     "expLevel": 177
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T13:56:03.543598+00:00"
+   "last_change": "2026-12-20T05:57:44.373906+00:00"
   },
   "#LLUUPVJQ9": {
    "name": "Ukrop",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 936,
-    "donationsReceived": 1665,
+    "donationsReceived": 1667,
     "trophies": 454,
     "builderBaseTrophies": 3792,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T00:35:51.022969+00:00"
+   "last_change": "2026-12-20T05:57:44.373906+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -313,11 +313,11 @@
     "donations": 1671,
     "donationsReceived": 2311,
     "trophies": 0,
-    "builderBaseTrophies": 3634,
+    "builderBaseTrophies": 3653,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T18:11:34.356816+00:00"
+   "last_change": "2026-12-20T05:57:44.373906+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -449,12 +449,12 @@
    "values": {
     "donations": 158,
     "donationsReceived": 0,
-    "trophies": 66,
+    "trophies": 86,
     "builderBaseTrophies": 3097,
     "expLevel": 213
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-17T21:54:06.344177+00:00"
+   "last_change": "2026-12-20T05:57:44.373906+00:00"
   },
   "#2LYVVJGJR": {
    "name": "$DiMoN$",
@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 710,
+    "donations": 712,
     "donationsReceived": 631,
     "trophies": 37,
-    "builderBaseTrophies": 4347,
+    "builderBaseTrophies": 4333,
     "expLevel": 193
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-19T13:56:03.543598+00:00"
+   "last_change": "2026-12-20T05:57:44.373906+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1115,10 +1115,10 @@
     "donationsReceived": 450,
     "trophies": 298,
     "builderBaseTrophies": 1227,
-    "expLevel": 38
+    "expLevel": 39
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-19T21:36:12.697132+00:00"
+   "last_change": "2026-12-20T05:57:44.373906+00:00"
   },
   "#GQYPGV9U": {
    "name": "Necromancer",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-20T01:02:24.144740+00:00"
+ "updated": "2026-12-20T05:57:44.539408+00:00"
 }
