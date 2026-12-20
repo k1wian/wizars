@@ -127,13 +127,13 @@
    "name": "Димаш",
    "values": {
     "donations": 1445,
-    "donationsReceived": 1320,
-    "trophies": 389,
+    "donationsReceived": 1321,
+    "trophies": 429,
     "builderBaseTrophies": 3459,
     "expLevel": 207
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T20:51:02.176483+00:00"
+   "last_change": "2026-12-20T20:55:08.494990+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -384,14 +384,14 @@
   "#LG2LULGQJ": {
    "name": "Enot1k",
    "values": {
-    "donations": 358,
+    "donations": 359,
     "donationsReceived": 445,
     "trophies": 413,
     "builderBaseTrophies": 3089,
     "expLevel": 178
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T20:53:05.527493+00:00"
+   "last_change": "2026-12-20T20:55:08.494990+00:00"
   },
   "#GQGUQJYJ2": {
    "name": "Pt.Sof…ck",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-20T20:53:05.730643+00:00"
+ "updated": "2026-12-20T20:55:08.666782+00:00"
 }
