@@ -152,12 +152,12 @@
    "values": {
     "donations": 1261,
     "donationsReceived": 2140,
-    "trophies": 372,
+    "trophies": 398,
     "builderBaseTrophies": 4409,
     "expLevel": 223
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T11:56:45.047868+00:00"
+   "last_change": "2026-12-20T17:27:07.679925+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -1114,11 +1114,11 @@
     "donations": 132,
     "donationsReceived": 470,
     "trophies": 298,
-    "builderBaseTrophies": 1264,
+    "builderBaseTrophies": 1274,
     "expLevel": 39
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-20T17:08:45.673531+00:00"
+   "last_change": "2026-12-20T17:27:07.679925+00:00"
   },
   "#GQYPGV9U": {
    "name": "Necromancer",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-20T17:25:05.143994+00:00"
+ "updated": "2026-12-20T17:27:07.790993+00:00"
 }
