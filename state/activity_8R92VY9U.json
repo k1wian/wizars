@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 2448,
+    "donations": 2510,
     "donationsReceived": 1302,
     "trophies": 824,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T11:56:45.047868+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -53,14 +53,14 @@
   "#8YJL0V2U8": {
    "name": "***Люцифер***",
    "values": {
-    "donations": 4989,
+    "donations": 5079,
     "donationsReceived": 1179,
     "trophies": 638,
     "builderBaseTrophies": 3393,
     "expLevel": 238
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T11:56:45.047868+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -127,25 +127,25 @@
    "name": "Димаш",
    "values": {
     "donations": 1332,
-    "donationsReceived": 1290,
+    "donationsReceived": 1320,
     "trophies": 389,
     "builderBaseTrophies": 3459,
     "expLevel": 207
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T12:15:22.850049+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 2487,
+    "donations": 2538,
     "donationsReceived": 472,
     "trophies": 0,
     "builderBaseTrophies": 3474,
     "expLevel": 194
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T21:36:12.697132+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 974,
-    "donationsReceived": 1755,
-    "trophies": 525,
+    "donationsReceived": 1843,
+    "trophies": 565,
     "builderBaseTrophies": 3792,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T11:56:45.047868+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -189,23 +189,23 @@
     "donations": 536,
     "donationsReceived": 297,
     "trophies": 360,
-    "builderBaseTrophies": 3628,
+    "builderBaseTrophies": 3643,
     "expLevel": 204
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-19T01:59:04.965749+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
    "values": {
     "donations": 787,
-    "donationsReceived": 4958,
+    "donationsReceived": 5045,
     "trophies": 493,
-    "builderBaseTrophies": 3458,
+    "builderBaseTrophies": 3493,
     "expLevel": 185
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-20T11:56:45.047868+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -841,14 +841,14 @@
   "#QGUJJGJGG": {
    "name": "Doshi",
    "values": {
-    "donations": 712,
+    "donations": 714,
     "donationsReceived": 631,
     "trophies": 37,
-    "builderBaseTrophies": 4333,
+    "builderBaseTrophies": 4357,
     "expLevel": 193
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-20T05:57:44.373906+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1114,11 +1114,11 @@
     "donations": 132,
     "donationsReceived": 470,
     "trophies": 298,
-    "builderBaseTrophies": 1240,
+    "builderBaseTrophies": 1264,
     "expLevel": 39
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-20T11:56:45.047868+00:00"
+   "last_change": "2026-12-20T17:08:45.673531+00:00"
   },
   "#GQYPGV9U": {
    "name": "Necromancer",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-20T12:23:36.008267+00:00"
+ "updated": "2026-12-20T17:08:45.791571+00:00"
 }
