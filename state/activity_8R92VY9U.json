@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 2759,
+    "donations": 2774,
     "donationsReceived": 1355,
     "trophies": 0,
     "builderBaseTrophies": 5000,
     "expLevel": 228
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-21T15:58:35.796917+00:00"
+   "last_change": "2026-12-21T16:11:06.910183+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -612,13 +612,13 @@
    "name": "KNYAZ",
    "values": {
     "donations": 157,
-    "donationsReceived": 387,
+    "donationsReceived": 402,
     "trophies": 0,
     "builderBaseTrophies": 3990,
     "expLevel": 195
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-12-21T15:58:35.796917+00:00"
+   "last_change": "2026-12-21T16:11:06.910183+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-21T16:09:02.848538+00:00"
+ "updated": "2026-12-21T16:11:07.099045+00:00"
 }
