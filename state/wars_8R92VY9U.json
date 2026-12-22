@@ -4237,7 +4237,7 @@
   "kind": "war",
   "opponent": "투게더",
   "end": "20261222T075344.000Z",
-  "state": "inWar",
+  "state": "warEnded",
   "attacks_per_member": 2,
   "members": {
    "#828Y2YJYJ": {
@@ -4382,8 +4382,8 @@
    },
    "#9QL9G9Y9V": {
     "name": "R1SE",
-    "used": 1,
-    "stars": 3
+    "used": 2,
+    "stars": 4
    },
    "#2LYVVJGJR": {
     "name": "$DiMoN$",
