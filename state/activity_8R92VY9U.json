@@ -140,12 +140,12 @@
    "values": {
     "donations": 2755,
     "donationsReceived": 472,
-    "trophies": 452,
+    "trophies": 480,
     "builderBaseTrophies": 3485,
     "expLevel": 194
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-23T11:32:51.548110+00:00"
+   "last_change": "2026-12-23T11:38:59.820247+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -201,11 +201,11 @@
     "donations": 1153,
     "donationsReceived": 5819,
     "trophies": 266,
-    "builderBaseTrophies": 3277,
+    "builderBaseTrophies": 3297,
     "expLevel": 186
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-23T11:16:22.241856+00:00"
+   "last_change": "2026-12-23T11:38:59.820247+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -313,11 +313,11 @@
     "donations": 1918,
     "donationsReceived": 2671,
     "trophies": 0,
-    "builderBaseTrophies": 3341,
+    "builderBaseTrophies": 3317,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-23T11:36:57.054976+00:00"
+   "last_change": "2026-12-23T11:38:59.820247+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-23T11:36:57.183383+00:00"
+ "updated": "2026-12-23T11:38:59.967612+00:00"
 }
