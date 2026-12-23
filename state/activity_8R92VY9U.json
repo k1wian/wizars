@@ -115,13 +115,13 @@
    "name": "КОЗАЧОК UA",
    "values": {
     "donations": 585,
-    "donationsReceived": 1536,
-    "trophies": 220,
-    "builderBaseTrophies": 3562,
+    "donationsReceived": 1585,
+    "trophies": 260,
+    "builderBaseTrophies": 3677,
     "expLevel": 217
    },
    "first_seen": "2026-12-05T20:35:04.344697+00:00",
-   "last_change": "2026-12-22T23:27:41.462346+00:00"
+   "last_change": "2026-12-23T03:34:00.106278+00:00"
   },
   "#Y929RQ0L2": {
    "name": "Димаш",
@@ -174,14 +174,14 @@
   "#QP8LPLL80": {
    "name": "Лорд",
    "values": {
-    "donations": 1184,
+    "donations": 1233,
     "donationsReceived": 1843,
     "trophies": 114,
     "builderBaseTrophies": 3792,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-22T23:27:41.462346+00:00"
+   "last_change": "2026-12-23T03:34:00.106278+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -263,12 +263,12 @@
    "values": {
     "donations": 546,
     "donationsReceived": 118,
-    "trophies": 36,
+    "trophies": 49,
     "builderBaseTrophies": 2951,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-22T11:10:45.734078+00:00"
+   "last_change": "2026-12-23T03:34:00.106278+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-22T23:54:28.447892+00:00"
+ "updated": "2026-12-23T03:34:00.281420+00:00"
 }
