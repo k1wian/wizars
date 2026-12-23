@@ -128,12 +128,12 @@
    "values": {
     "donations": 1813,
     "donationsReceived": 1593,
-    "trophies": 173,
+    "trophies": 204,
     "builderBaseTrophies": 3530,
     "expLevel": 208
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-23T18:20:25.267774+00:00"
+   "last_change": "2026-12-23T18:26:35.638379+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-23T18:24:32.306500+00:00"
+ "updated": "2026-12-23T18:26:35.822089+00:00"
 }
