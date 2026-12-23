@@ -1114,11 +1114,11 @@
     "donations": 132,
     "donationsReceived": 470,
     "trophies": 322,
-    "builderBaseTrophies": 1314,
+    "builderBaseTrophies": 1340,
     "expLevel": 41
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-22T23:27:41.462346+00:00"
+   "last_change": "2026-12-23T11:30:48.363508+00:00"
   },
   "#GQYPGV9U": {
    "name": "Necromancer",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-23T11:28:45.917516+00:00"
+ "updated": "2026-12-23T11:30:48.496514+00:00"
 }
