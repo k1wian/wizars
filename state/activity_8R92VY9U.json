@@ -176,24 +176,24 @@
    "values": {
     "donations": 1233,
     "donationsReceived": 1843,
-    "trophies": 155,
+    "trophies": 223,
     "builderBaseTrophies": 3792,
     "expLevel": 192
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-23T18:05:45.063913+00:00"
+   "last_change": "2026-12-24T03:37:00.839693+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
     "donations": 576,
     "donationsReceived": 297,
-    "trophies": 352,
+    "trophies": 380,
     "builderBaseTrophies": 3652,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-23T18:05:45.063913+00:00"
+   "last_change": "2026-12-24T03:37:00.839693+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -1172,5 +1172,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-23T23:51:24.948930+00:00"
+ "updated": "2026-12-24T03:37:01.021744+00:00"
 }
