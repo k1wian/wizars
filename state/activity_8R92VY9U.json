@@ -129,11 +129,11 @@
     "donations": 2022,
     "donationsReceived": 1842,
     "trophies": 473,
-    "builderBaseTrophies": 3730,
+    "builderBaseTrophies": 3743,
     "expLevel": 208
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-24T22:36:48.813937+00:00"
+   "last_change": "2026-12-25T10:32:58.238444+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -613,12 +613,12 @@
    "values": {
     "donations": 379,
     "donationsReceived": 593,
-    "trophies": 55,
+    "trophies": 81,
     "builderBaseTrophies": 4245,
     "expLevel": 196
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-12-25T10:06:07.998217+00:00"
+   "last_change": "2026-12-25T10:32:58.238444+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-25T10:30:54.773073+00:00"
+ "updated": "2026-12-25T10:32:58.411964+00:00"
 }
