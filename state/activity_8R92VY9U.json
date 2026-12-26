@@ -176,24 +176,24 @@
    "values": {
     "donations": 1233,
     "donationsReceived": 1931,
-    "trophies": 267,
+    "trophies": 288,
     "builderBaseTrophies": 3792,
     "expLevel": 193
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-25T10:06:07.998217+00:00"
+   "last_change": "2026-12-26T02:32:10.106334+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
-    "donations": 608,
+    "donations": 631,
     "donationsReceived": 297,
-    "trophies": 389,
+    "trophies": 429,
     "builderBaseTrophies": 3652,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-24T11:15:05.767592+00:00"
+   "last_change": "2026-12-26T02:32:10.106334+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 1983,
-    "donationsReceived": 3004,
+    "donationsReceived": 3027,
     "trophies": 0,
     "builderBaseTrophies": 3000,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-25T17:35:34.676904+00:00"
+   "last_change": "2026-12-26T02:32:10.106334+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -844,11 +844,11 @@
     "donations": 822,
     "donationsReceived": 719,
     "trophies": 181,
-    "builderBaseTrophies": 4335,
+    "builderBaseTrophies": 4354,
     "expLevel": 193
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-24T17:53:03.402706+00:00"
+   "last_change": "2026-12-26T02:32:10.106334+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-25T22:31:57.389947+00:00"
+ "updated": "2026-12-26T02:32:10.286783+00:00"
 }
