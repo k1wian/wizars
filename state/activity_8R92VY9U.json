@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 3058,
+    "donations": 3088,
     "donationsReceived": 1945,
-    "trophies": 618,
+    "trophies": 632,
     "builderBaseTrophies": 5000,
     "expLevel": 229
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T16:06:14.796848+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -140,12 +140,12 @@
    "values": {
     "donations": 3095,
     "donationsReceived": 472,
-    "trophies": 500,
+    "trophies": 510,
     "builderBaseTrophies": 3613,
     "expLevel": 195
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T20:16:13.734605+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -186,14 +186,14 @@
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
-    "donations": 631,
+    "donations": 661,
     "donationsReceived": 297,
     "trophies": 469,
     "builderBaseTrophies": 3588,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T20:22:26.803736+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -274,13 +274,13 @@
    "name": "Sənan",
    "values": {
     "donations": 467,
-    "donationsReceived": 2898,
+    "donationsReceived": 3046,
     "trophies": 0,
     "builderBaseTrophies": 3379,
     "expLevel": 176
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T16:06:14.796848+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#QUPVR0CU2": {
    "name": "чвв",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 1983,
-    "donationsReceived": 3234,
+    "donationsReceived": 3418,
     "trophies": 0,
     "builderBaseTrophies": 3000,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T20:16:13.734605+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -372,14 +372,14 @@
   "#2G8R2UJGQ": {
    "name": "DiMoN 2",
    "values": {
-    "donations": 458,
+    "donations": 525,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 1129,
     "expLevel": 170
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T16:12:29.066678+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#LG2LULGQJ": {
    "name": "Enot1k",
@@ -700,14 +700,14 @@
   "#LCGURCCL": {
    "name": "rewero",
    "values": {
-    "donations": 2661,
+    "donations": 2664,
     "donationsReceived": 1606,
     "trophies": 492,
     "builderBaseTrophies": 2997,
     "expLevel": 158
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-26T20:16:13.734605+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1137,14 +1137,14 @@
   "#9QL9G9Y9V": {
    "name": "R1SE",
    "values": {
-    "donations": 287,
+    "donations": 489,
     "donationsReceived": 582,
     "trophies": 0,
     "builderBaseTrophies": 2475,
     "expLevel": 196
    },
    "first_seen": "2026-12-09T02:52:31.023582+00:00",
-   "last_change": "2026-12-26T09:34:51.241035+00:00"
+   "last_change": "2026-12-26T23:54:17.778801+00:00"
   },
   "#YJVUCCV00": {
    "name": "Smile",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-26T20:42:54.497045+00:00"
+ "updated": "2026-12-26T23:54:17.947710+00:00"
 }
