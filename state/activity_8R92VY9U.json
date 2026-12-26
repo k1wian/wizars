@@ -150,14 +150,14 @@
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
-    "donations": 1686,
+    "donations": 1741,
     "donationsReceived": 3051,
     "trophies": 420,
     "builderBaseTrophies": 4409,
     "expLevel": 223
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T09:34:51.241035+00:00"
+   "last_change": "2026-12-26T09:57:29.612360+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -224,13 +224,13 @@
    "name": "mikki",
    "values": {
     "donations": 388,
-    "donationsReceived": 2871,
+    "donationsReceived": 2926,
     "trophies": 497,
     "builderBaseTrophies": 3428,
     "expLevel": 181
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T09:34:51.241035+00:00"
+   "last_change": "2026-12-26T09:57:29.612360+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-26T09:55:26.904160+00:00"
+ "updated": "2026-12-26T09:57:29.784459+00:00"
 }
