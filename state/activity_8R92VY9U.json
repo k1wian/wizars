@@ -702,12 +702,12 @@
    "values": {
     "donations": 2603,
     "donationsReceived": 1518,
-    "trophies": 172,
+    "trophies": 212,
     "builderBaseTrophies": 2918,
     "expLevel": 158
    },
    "first_seen": "2026-11-11T17:27:53.634582+00:00",
-   "last_change": "2026-12-26T16:22:42.395746+00:00"
+   "last_change": "2026-12-26T16:24:45.225074+00:00"
   },
   "#GQYLYGRLP": {
    "name": "KAZAKH",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-26T16:22:42.519254+00:00"
+ "updated": "2026-12-26T16:24:45.346727+00:00"
 }
