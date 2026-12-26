@@ -189,11 +189,11 @@
     "donations": 631,
     "donationsReceived": 297,
     "trophies": 469,
-    "builderBaseTrophies": 3644,
+    "builderBaseTrophies": 3588,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T20:20:22.121363+00:00"
+   "last_change": "2026-12-26T20:22:26.803736+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-26T20:20:22.610967+00:00"
+ "updated": "2026-12-26T20:22:26.923048+00:00"
 }
