@@ -138,14 +138,14 @@
   "#9VC8PYRLJ": {
    "name": "GANNIK",
    "values": {
-    "donations": 3095,
+    "donations": 3148,
     "donationsReceived": 472,
     "trophies": 510,
     "builderBaseTrophies": 3627,
     "expLevel": 195
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-27T17:54:06.943502+00:00"
+   "last_change": "2026-12-27T18:00:20.143027+00:00"
   },
   "#CVU8VG99": {
    "name": "пидос-барабос",
@@ -175,13 +175,13 @@
    "name": "Лорд",
    "values": {
     "donations": 1233,
-    "donationsReceived": 2019,
-    "trophies": 627,
+    "donationsReceived": 2072,
+    "trophies": 637,
     "builderBaseTrophies": 3792,
     "expLevel": 193
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-27T17:54:06.943502+00:00"
+   "last_change": "2026-12-27T18:00:20.143027+00:00"
   },
   "#9R88GUV9Q": {
    "name": "KILLER F",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-27T17:58:17.689415+00:00"
+ "updated": "2026-12-27T18:00:21.739132+00:00"
 }
