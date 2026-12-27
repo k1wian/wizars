@@ -102,14 +102,14 @@
   "#9PR09PCV": {
    "name": "шах",
    "values": {
-    "donations": 471,
+    "donations": 542,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 3348,
     "expLevel": 223
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-18T22:59:18.507211+00:00"
+   "last_change": "2026-12-27T04:58:46.661798+00:00"
   },
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
@@ -225,12 +225,12 @@
    "values": {
     "donations": 669,
     "donationsReceived": 3265,
-    "trophies": 497,
+    "trophies": 508,
     "builderBaseTrophies": 3428,
     "expLevel": 181
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T20:16:13.734605+00:00"
+   "last_change": "2026-12-27T04:58:46.661798+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -263,12 +263,12 @@
    "values": {
     "donations": 546,
     "donationsReceived": 118,
-    "trophies": 138,
+    "trophies": 161,
     "builderBaseTrophies": 2951,
     "expLevel": 201
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-25T22:05:18.759059+00:00"
+   "last_change": "2026-12-27T04:58:46.661798+00:00"
   },
   "#GQP0CLC82": {
    "name": "Sənan",
@@ -311,13 +311,13 @@
    "name": "H A N I B A L",
    "values": {
     "donations": 1983,
-    "donationsReceived": 3418,
+    "donationsReceived": 3527,
     "trophies": 0,
-    "builderBaseTrophies": 3000,
+    "builderBaseTrophies": 3201,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-26T23:54:17.778801+00:00"
+   "last_change": "2026-12-27T04:58:46.661798+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -611,14 +611,14 @@
   "#QQLGR0C9G": {
    "name": "KNYAZ",
    "values": {
-    "donations": 394,
+    "donations": 432,
     "donationsReceived": 593,
-    "trophies": 81,
+    "trophies": 451,
     "builderBaseTrophies": 4245,
     "expLevel": 196
    },
    "first_seen": "2026-11-07T11:34:38.421097+00:00",
-   "last_change": "2026-12-26T02:36:23.827217+00:00"
+   "last_change": "2026-12-27T04:58:46.661798+00:00"
   },
   "#GCU8UV288": {
    "name": "Merknu",
@@ -844,11 +844,11 @@
     "donations": 895,
     "donationsReceived": 719,
     "trophies": 181,
-    "builderBaseTrophies": 4169,
+    "builderBaseTrophies": 4181,
     "expLevel": 193
    },
    "first_seen": "2026-11-19T09:01:06.369207+00:00",
-   "last_change": "2026-12-27T00:17:25.982276+00:00"
+   "last_change": "2026-12-27T04:58:46.661798+00:00"
   },
   "#8PJ8JLG0G": {
    "name": "hhhhh",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-27T00:19:29.293885+00:00"
+ "updated": "2026-12-27T04:58:46.775146+00:00"
 }
