@@ -28,14 +28,14 @@
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 3568,
+    "donations": 3656,
     "donationsReceived": 2034,
-    "trophies": 748,
+    "trophies": 773,
     "builderBaseTrophies": 5000,
     "expLevel": 229
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-27T21:58:52.621186+00:00"
+   "last_change": "2026-12-28T02:01:40.900810+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -78,13 +78,13 @@
    "name": "Ukrop",
    "values": {
     "donations": 435,
-    "donationsReceived": 1313,
+    "donationsReceived": 1401,
     "trophies": 280,
     "builderBaseTrophies": 3111,
     "expLevel": 200
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-27T22:02:58.023848+00:00"
+   "last_change": "2026-12-28T02:01:40.900810+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -188,12 +188,12 @@
    "values": {
     "donations": 661,
     "donationsReceived": 297,
-    "trophies": 497,
+    "trophies": 511,
     "builderBaseTrophies": 3588,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-27T11:42:16.121600+00:00"
+   "last_change": "2026-12-28T02:01:40.900810+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -225,12 +225,12 @@
    "values": {
     "donations": 684,
     "donationsReceived": 3378,
-    "trophies": 548,
+    "trophies": 559,
     "builderBaseTrophies": 3428,
     "expLevel": 181
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-27T21:58:52.621186+00:00"
+   "last_change": "2026-12-28T02:01:40.900810+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -287,12 +287,12 @@
    "values": {
     "donations": 412,
     "donationsReceived": 974,
-    "trophies": 50,
+    "trophies": 434,
     "builderBaseTrophies": 2613,
     "expLevel": 149
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-25T22:05:18.759059+00:00"
+   "last_change": "2026-12-28T02:01:40.900810+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -386,12 +386,12 @@
    "values": {
     "donations": 567,
     "donationsReceived": 694,
-    "trophies": 65,
+    "trophies": 130,
     "builderBaseTrophies": 3089,
     "expLevel": 180
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-27T17:54:06.943502+00:00"
+   "last_change": "2026-12-28T02:01:40.900810+00:00"
   },
   "#GQGUQJYJ2": {
    "name": "Pt.Sof…ck",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-27T22:25:27.468741+00:00"
+ "updated": "2026-12-28T02:01:41.061620+00:00"
 }
