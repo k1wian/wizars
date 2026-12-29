@@ -55,12 +55,12 @@
    "values": {
     "donations": 319,
     "donationsReceived": 0,
-    "trophies": 69,
+    "trophies": 84,
     "builderBaseTrophies": 3393,
     "expLevel": 238
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-29T12:08:05.978111+00:00"
+   "last_change": "2026-12-29T12:32:55.245810+00:00"
   },
   "#G8RC08CGG": {
    "name": "Lancelot",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-29T12:30:52.302087+00:00"
+ "updated": "2026-12-29T12:32:55.408498+00:00"
 }
