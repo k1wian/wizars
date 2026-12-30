@@ -16,26 +16,26 @@
   "#29JGGU8J2": {
    "name": "DiMoN",
    "values": {
-    "donations": 79,
+    "donations": 91,
     "donationsReceived": 0,
     "trophies": 0,
     "builderBaseTrophies": 4426,
     "expLevel": 252
    },
    "first_seen": "2026-11-21T11:00:32.502944+00:00",
-   "last_change": "2026-12-29T20:18:36.500976+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#828Y2YJYJ": {
    "name": "B.O.T",
    "values": {
-    "donations": 100,
+    "donations": 153,
     "donationsReceived": 89,
-    "trophies": 70,
+    "trophies": 92,
     "builderBaseTrophies": 5000,
     "expLevel": 229
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-30T01:28:23.159764+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -104,12 +104,12 @@
    "values": {
     "donations": 0,
     "donationsReceived": 0,
-    "trophies": 38,
+    "trophies": 49,
     "builderBaseTrophies": 3348,
     "expLevel": 223
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-29T20:18:36.500976+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#8VVPJLCJG": {
    "name": "КОЗАЧОК UA",
@@ -127,13 +127,13 @@
    "name": "Димаш",
    "values": {
     "donations": 39,
-    "donationsReceived": 0,
-    "trophies": 74,
+    "donationsReceived": 83,
+    "trophies": 137,
     "builderBaseTrophies": 3659,
     "expLevel": 208
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-29T12:08:05.978111+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#9VC8PYRLJ": {
    "name": "GANNIK",
@@ -150,26 +150,26 @@
   "#CVU8VG99": {
    "name": "пидос-барабос",
    "values": {
-    "donations": 125,
+    "donations": 155,
     "donationsReceived": 129,
     "trophies": 129,
     "builderBaseTrophies": 4409,
     "expLevel": 224
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-30T01:28:23.159764+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
    "values": {
-    "donations": 0,
+    "donations": 41,
     "donationsReceived": 0,
-    "trophies": 164,
+    "trophies": 224,
     "builderBaseTrophies": 3553,
     "expLevel": 211
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-29T12:08:05.978111+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#QP8LPLL80": {
    "name": "Лорд",
@@ -186,14 +186,14 @@
   "#9R88GUV9Q": {
    "name": "KILLER F",
    "values": {
-    "donations": 0,
+    "donations": 38,
     "donationsReceived": 0,
     "trophies": 523,
     "builderBaseTrophies": 3588,
     "expLevel": 205
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-29T20:18:36.500976+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#GLYP9PJJ9": {
    "name": "GAS",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 104,
-    "donationsReceived": 302,
+    "donations": 154,
+    "donationsReceived": 393,
     "trophies": 0,
-    "builderBaseTrophies": 3259,
+    "builderBaseTrophies": 3271,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-29T20:18:36.500976+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1101,13 +1101,13 @@
    "name": "timka☆♤",
    "values": {
     "donations": 0,
-    "donationsReceived": 183,
+    "donationsReceived": 233,
     "trophies": 0,
     "builderBaseTrophies": 2597,
     "expLevel": 206
    },
    "first_seen": "2026-12-03T14:00:54.036625+00:00",
-   "last_change": "2026-12-29T12:08:05.978111+00:00"
+   "last_change": "2026-12-30T08:29:45.408369+00:00"
   },
   "#R9GCQVU00": {
    "name": "GANNIK_1",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-30T01:55:16.760302+00:00"
+ "updated": "2026-12-30T08:29:45.526738+00:00"
 }
