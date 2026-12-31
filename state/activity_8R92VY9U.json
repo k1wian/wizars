@@ -77,14 +77,14 @@
   "#LLUUPVJQ9": {
    "name": "Ukrop",
    "values": {
-    "donations": 20,
+    "donations": 93,
     "donationsReceived": 143,
     "trophies": 209,
     "builderBaseTrophies": 3111,
     "expLevel": 200
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-30T22:23:03.515099+00:00"
+   "last_change": "2026-12-31T10:49:47.438580+00:00"
   },
   "#LGYRCUVCY": {
    "name": "Sᴇᴋʀᴇᴛ❤️",
@@ -199,13 +199,13 @@
    "name": "GAS",
    "values": {
     "donations": 129,
-    "donationsReceived": 243,
-    "trophies": 217,
+    "donationsReceived": 316,
+    "trophies": 243,
     "builderBaseTrophies": 3660,
     "expLevel": 187
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-31T10:31:11.919545+00:00"
+   "last_change": "2026-12-31T10:49:47.438580+00:00"
   },
   "#G9U9LJC9G": {
    "name": "Navi | Fantasy",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2026-12-31T10:47:44.450392+00:00"
+ "updated": "2026-12-31T10:49:47.608249+00:00"
 }
