@@ -152,12 +152,12 @@
    "values": {
     "donations": 155,
     "donationsReceived": 212,
-    "trophies": 139,
+    "trophies": 165,
     "builderBaseTrophies": 4409,
     "expLevel": 224
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-31T10:31:11.919545+00:00"
+   "last_change": "2027-01-01T07:29:46.680662+00:00"
   },
   "#Y829CLVP9": {
    "name": "♡《ALTOXA 》♡",
@@ -223,14 +223,14 @@
   "#GJLUCQ2CC": {
    "name": "mikki",
    "values": {
-    "donations": 0,
-    "donationsReceived": 339,
+    "donations": 30,
+    "donationsReceived": 394,
     "trophies": 119,
     "builderBaseTrophies": 3428,
     "expLevel": 182
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-31T18:31:07.843580+00:00"
+   "last_change": "2027-01-01T07:29:46.680662+00:00"
   },
   "#GPLGJCLJV": {
    "name": "Lazari95",
@@ -310,14 +310,14 @@
   "#LP2Q080P0": {
    "name": "H A N I B A L",
    "values": {
-    "donations": 264,
-    "donationsReceived": 783,
+    "donations": 319,
+    "donationsReceived": 813,
     "trophies": 0,
-    "builderBaseTrophies": 3348,
+    "builderBaseTrophies": 3346,
     "expLevel": 221
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2026-12-31T18:31:07.843580+00:00"
+   "last_change": "2027-01-01T07:29:46.680662+00:00"
   },
   "#G2CUYPRQV": {
    "name": "ZERO",
@@ -1116,10 +1116,10 @@
     "donationsReceived": 0,
     "trophies": 268,
     "builderBaseTrophies": 1457,
-    "expLevel": 49
+    "expLevel": 50
    },
    "first_seen": "2026-12-05T14:03:54.975954+00:00",
-   "last_change": "2026-12-31T18:31:07.843580+00:00"
+   "last_change": "2027-01-01T07:29:46.680662+00:00"
   },
   "#GQYPGV9U": {
    "name": "Necromancer",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2027-01-01T00:33:17.188982+00:00"
+ "updated": "2027-01-01T07:29:46.793000+00:00"
 }
