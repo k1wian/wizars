@@ -29,13 +29,13 @@
    "name": "B.O.T",
    "values": {
     "donations": 272,
-    "donationsReceived": 178,
+    "donationsReceived": 179,
     "trophies": 569,
     "builderBaseTrophies": 5000,
     "expLevel": 229
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2027-01-01T22:08:39.887463+00:00"
+   "last_change": "2027-01-02T02:50:45.752407+00:00"
   },
   "#GU9LPJCP": {
    "name": "Pt.PeaceDallies",
@@ -285,14 +285,14 @@
   "#QUPVR0CU2": {
    "name": "чвв",
    "values": {
-    "donations": 48,
+    "donations": 49,
     "donationsReceived": 30,
     "trophies": 0,
     "builderBaseTrophies": 2643,
     "expLevel": 151
    },
    "first_seen": "2026-11-06T17:02:07.539463+00:00",
-   "last_change": "2027-01-01T22:08:39.887463+00:00"
+   "last_change": "2027-01-02T02:50:45.752407+00:00"
   },
   "#20VL0JRV8": {
    "name": "GoldBerg",
@@ -1173,5 +1173,5 @@
    "left_at": "2026-12-16T17:50:46.423449+00:00"
   }
  },
- "updated": "2027-01-01T22:35:18.503749+00:00"
+ "updated": "2027-01-02T02:50:45.950084+00:00"
 }
